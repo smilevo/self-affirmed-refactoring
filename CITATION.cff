@@ -1,0 +1,135 @@
+cff-version: 1.2.0
+message: "This repository is a collection of replication packages. If you use one, please cite the paper that matches it (see references), and this collection if appropriate."
+type: dataset
+title: "Self-Affirmed Refactoring: Replication Packages"
+url: "https://smilevo.github.io/self-affirmed-refactoring/"
+repository-code: "https://github.com/smilevo/self-affirmed-refactoring"
+license: CC-BY-4.0
+authors:
+  # TODO: confirm the author list for the collection
+  - family-names: "AlOmar"
+    given-names: "Eman Abdullah"
+    email: "ealomar@stevens.edu"
+  - family-names: "Mkaouer"
+    given-names: "Mohamed Wiem"
+    email: "mwmvse@rit.edu"
+references:
+  - type: conference-paper
+    title: "Can Refactoring be Self-Affirmed? An Exploratory Study on How Developers Document their Refactoring Activities in Commit Messages"
+    authors:
+      - name: "TODO: add authors"
+    year: 2019
+    collection-title: "3rd International Workshop on Refactoring (IWoR)"
+    url: "https://ieeexplore.ieee.org/document/8844429"
+  - type: conference-paper
+    title: "On the Impact of Refactoring on the Relationship between Quality Attributes and Design Metrics"
+    authors:
+      - name: "TODO: add authors"
+    year: 2019
+    collection-title: "International Symposium on Empirical Software Engineering and Measurement (ESEM)"
+    url: "https://ieeexplore.ieee.org/document/8870177"
+  - type: article
+    title: "Toward the Automatic Classification of Self-Affirmed Refactoring"
+    authors:
+      - name: "TODO: add authors"
+    year: 2020
+    journal: "Journal of Systems and Software"
+    url: "https://www.sciencedirect.com/science/article/pii/S016412122030217X"
+  - type: conference-paper
+    title: "How Do Developers Refactor Code to Improve Code Reusability?"
+    authors:
+      - name: "TODO: add authors"
+    year: 2020
+    collection-title: "International Conference on Software and Systems Reuse (ICSR)"
+    url: "https://www.springerprofessional.de/how-do-developers-refactor-code-to-improve-code-reusability/18643092"
+  - type: article
+    title: "How We Refactor and How We Document it? On the Use of Supervised Machine Learning Algorithms to Classify Refactoring Documentation"
+    authors:
+      - name: "TODO: add authors"
+    year: 2020
+    journal: "Expert Systems with Applications"
+    url: "https://www.sciencedirect.com/science/article/pii/S095741742030912X"
+  - type: book-section
+    title: "Mining and Managing Big Data Refactoring for Design Improvement: Are We There Yet?"
+    authors:
+      - name: "TODO: add authors"
+    year: 2020
+    collection-title: "Knowledge Management in the Development of Data-Intensive Systems (book chapter)"
+    url: "https://www.taylorfrancis.com/chapters/edit/10.1201/9781003001188-9/mining-managing-big-data-refactoring-design-improvement-yet-eman-abdullah-alomar-mohamed-wiem-mkaouer-ali-ouni"
+  - type: conference-paper
+    title: "Refactoring Practices in the Context of Modern Code Review: An Industrial Case Study at Xerox"
+    authors:
+      - name: "TODO: add authors"
+    year: 2021
+    collection-title: "International Conference on Software Engineering (ICSE)"
+    url: "https://ieeexplore.ieee.org/document/9401999"
+  - type: article
+    title: "Behind the Scenes: On the Relationship Between Developer Experience and Refactoring"
+    authors:
+      - name: "TODO: add authors"
+    year: 2021
+    journal: "Journal of Software: Evolution and Process"
+    doi: "10.1002/smr.2395"
+  - type: article
+    title: "Refactoring for Reuse: An Empirical Study"
+    authors:
+      - name: "TODO: add authors"
+    year: 2021
+    journal: "Innovations in Systems and Software Engineering"
+    doi: "10.1007/s11334-021-00422-6"
+  - type: article
+    title: "On the Documentation of Refactoring Types"
+    authors:
+      - name: "TODO: add authors"
+    year: 2021
+    journal: "Automated Software Engineering"
+    doi: "10.1007/s10515-021-00314-w"
+  - type: conference-paper
+    title: "Code Review Practices for Refactoring Changes: An Empirical Study on OpenStack"
+    authors:
+      - name: "TODO: add authors"
+    year: 2022
+    collection-title: "Mining Software Repositories (MSR), Technical Track"
+    doi: "10.1145/3524842.3527932"
+  - type: conference-paper
+    title: "An Exploratory Study on Refactoring Documentation in Issues Handling"
+    authors:
+      - name: "TODO: add authors"
+    year: 2022
+    collection-title: "Mining Software Repositories (MSR), Mining Challenge"
+    doi: "10.1145/3524842.3528525"
+  - type: conference-paper
+    title: "On the Use of Static Analysis to Engage Students with Software Quality Improvement: An Experience with PMD"
+    authors:
+      - name: "TODO: add authors"
+    year: 2023
+    collection-title: "International Conference on Software Engineering (ICSE)"
+    url: "https://ieeexplore.ieee.org/document/10172545"
+  - type: conference-paper
+    title: "How to Refactor this Code? An Exploratory Study on Developer-ChatGPT Refactoring Conversations"
+    authors:
+      - name: "TODO: add authors"
+    year: 2024
+    collection-title: "Mining Software Repositories (MSR)"
+    doi: "10.1145/3643991.3645081"
+  - type: article
+    title: "Deciphering Refactoring Branch Dynamics in Modern Code Review: An Empirical Study on Qt"
+    authors:
+      - name: "TODO: add authors"
+    year: 2024
+    journal: "Information and Software Technology"
+    url: "https://www.sciencedirect.com/science/article/abs/pii/S0950584924002015"
+  - type: article
+    title: "An Empirical Study on the Impact of Code Duplication-aware Refactoring Practices on Quality Metrics"
+    authors:
+      - name: "TODO: add authors"
+    year: 2025
+    journal: "Information and Software Technology"
+    url: "https://www.sciencedirect.com/science/article/pii/S0950584925000266"
+  - type: conference-paper
+    title: "ChatGPT for Code Refactoring: Analyzing Topics, Interaction, and Effective Prompts"
+    authors:
+      - name: "TODO: add authors"
+    year: 2025
+    collection-title: "International Conference on Collaborative Advances in Software and Computing (CASCON)"
+    # TODO: add DOI/URL (the website currently reuses the MSR 2024 link for this entry)
