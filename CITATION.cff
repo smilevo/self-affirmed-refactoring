@@ -48,8 +48,10 @@ references:
         given-names: "Mohamed Wiem"
       - family-names: "Ouni"
         given-names: "Ali"
-    year: 2020
+    year: 2021
     journal: "Journal of Systems and Software"
+    volume: 171
+    notes: "Article 110821; published online in 2020."
     url: "https://www.sciencedirect.com/science/article/pii/S016412122030217X"
   - type: conference-paper
     title: "How Do Developers Refactor Code to Improve Code Reusability?"
