@@ -37,7 +37,7 @@ externally (Google Drive, SharePoint, or Google Sites); each paper's page links 
 | [On the Use of Static Analysis to Engage Students with Software Quality Improvement: An Experience with PMD](https://ieeexplore.ieee.org/document/10172545) | ICSE 2023 | [Data/PMD.pdf](Data/PMD.pdf) | [PDF](Preprint/ICSE23-preprint.pdf) |
 | [How to Refactor this Code? An Exploratory Study on Developer-ChatGPT Refactoring Conversations](https://dl.acm.org/doi/10.1145/3643991.3645081) | MSR 2024 | [MSR24_index.html](MSR24_index.html) | [PDF](Preprint/MSR24-preprint.pdf) |
 | [Deciphering Refactoring Branch Dynamics in Modern Code Review: An Empirical Study on Qt](https://www.sciencedirect.com/science/article/abs/pii/S0950584924002015) | IST 2024 | [IST24_index.html](IST24_index.html) | [PDF](Preprint/IST24-preprint.pdf) |
-| [An Empirical Study on the Impact of Code Duplication-aware Refactoring Practices on Quality Metrics](https://www.sciencedirect.com/science/article/pii/S0950584925000266) | IST 2025 | [IST25_index.html](IST25_index.html) | [PDF](Preprint/IST24-preprint2.pdf) |
+| [An Empirical Study on the Impact of Code Duplication-aware Refactoring Practices on Quality Metrics](https://www.sciencedirect.com/science/article/pii/S0950584925000266) | IST 2025 | [IST25_index.html](IST25_index.html) | [PDF](Preprint/IST25-preprint.pdf) |
 | [ChatGPT for Code Refactoring: Analyzing Topics, Interaction, and Effective Prompts](https://doi.org/10.1109/CASCON66301.2025.00068) | CASCON 2025 | [GPT-refactoring/index.html](GPT-refactoring/index.html) | [PDF](Preprint/CASCON25-preprint.pdf) |
 
 ## Repository layout
