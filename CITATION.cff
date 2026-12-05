@@ -132,4 +132,4 @@ references:
       - name: "TODO: add authors"
     year: 2025
     collection-title: "International Conference on Collaborative Advances in Software and Computing (CASCON)"
-    # TODO: add DOI/URL (the website currently reuses the MSR 2024 link for this entry)
+    doi: "10.1109/CASCON66301.2025.00068"
