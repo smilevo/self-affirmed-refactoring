@@ -102,9 +102,13 @@ references:
         given-names: "Mohamed Wiem"
       - family-names: "Ouni"
         given-names: "Ali"
-    year: 2020
-    collection-title: "Knowledge Management in the Development of Data-Intensive Systems (book chapter)"
-    url: "https://www.taylorfrancis.com/chapters/edit/10.1201/9781003001188-9/mining-managing-big-data-refactoring-design-improvement-yet-eman-abdullah-alomar-mohamed-wiem-mkaouer-ali-ouni"
+    year: 2021
+    collection-title: "Knowledge Management in the Development of Data-Intensive Systems"
+    publisher:
+      name: "Auerbach Publications (CRC Press)"
+    start: 127
+    end: 140
+    doi: "10.1201/9781003001188-9"
   - type: conference-paper
     title: "Refactoring Practices in the Context of Modern Code Review: An Industrial Case Study at Xerox"
     authors:
