@@ -26,5 +26,15 @@
   </main>
   {% include footer.html %}
   <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+<dialog id="cite-dialog" class="cite-dialog" aria-labelledby="cite-title">
+  <h2 id="cite-title" class="cite-title">Cite this paper</h2>
+  <pre class="bibtex" id="cite-bib" tabindex="0"></pre>
+  <div class="cite-actions">
+    <span class="copy-status" id="cite-status" role="status" aria-live="polite"></span>
+    <button class="btn btn-small" type="button" id="cite-copy">Copy</button>
+    <button class="btn btn-small" type="button" id="cite-download">Download .bib</button>
+    <button class="btn btn-small btn-ghost" type="button" id="cite-close">Close</button>
+  </div>
+</dialog>
 </body>
 </html>

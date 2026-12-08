@@ -50,16 +50,7 @@ layout: default
   {% if page.authors and page.bibtype %}
   <section class="section" id="cite" aria-labelledby="cite-h">
     <h2 id="cite-h">Cite this paper</h2>
-    {% assign key = page.slug | default: page.title | slugify | truncate: 24, '' %}
-    {% assign lb = '{' %}{% assign rb = '}' %}
-    {% capture bib %}@{{ page.bibtype }}{{ lb }}{{ key }}{{ page.year }},
-  title     = {{ lb }}{{ lb }}{{ page.title }}{{ rb }}{{ rb }},
-  author    = {{ lb }}{{ page.authors | join: ' and ' }}{{ rb }},
-  {% if page.bibtype == 'article' %}journal   = {{ lb }}{{ page.venue }}{{ rb }},{% else %}booktitle = {{ lb }}{{ page.venue }}{{ rb }},{% endif %}
-  year      = {{ lb }}{{ page.year }}{{ rb }}{% if page.publisher %},
-  publisher = {{ lb }}{{ page.publisher }}{{ rb }}{% endif %}{% if page.doi %},
-  doi       = {{ lb }}{{ page.doi }}{{ rb }}{% endif %}
-{{ rb }}{% endcapture %}
+    {% capture bib %}{% include bibtex.html paper=page %}{% endcapture %}
     <pre class="bibtex" id="bibtex"><code>{{ bib | strip | escape }}</code></pre>
     <button class="btn btn-small" type="button" data-copy="#bibtex">Copy BibTeX</button>
     <span class="copy-status" role="status" aria-live="polite"></span>
