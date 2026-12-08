@@ -69,7 +69,7 @@ externally (Google Drive, SharePoint, or Google Sites); each paper's page links 
 
 The `Data/` folder contains further files, including the `*_update.csv`
 versions of the commit datasets, manual classifications, and replication
-scripts. Each paper's page on the website describes which files it uses and how
+scripts. See [`Data/README.md`](Data/README.md) for a description of every file. Each paper's page on the website describes which files it uses and how
 the data was collected.
 
 ## Running the website locally
