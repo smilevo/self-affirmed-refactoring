@@ -47,4 +47,37 @@
       }
     });
   });
+
+  // Cite dialog on paper cards
+  var dlg = document.getElementById('cite-dialog');
+  if (dlg) {
+    var pre = document.getElementById('cite-bib');
+    var st = document.getElementById('cite-status');
+    var key = 'citation';
+    function say(t) { st.textContent = t; setTimeout(function () { st.textContent = ''; }, 2500); }
+    document.querySelectorAll('[data-cite]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var tpl = btn.closest('.paper-card').querySelector('template.bib-src');
+        pre.textContent = tpl.content.textContent.trim();
+        key = btn.getAttribute('data-cite');
+        if (dlg.showModal) { dlg.showModal(); } else { dlg.setAttribute('open', ''); }
+        document.getElementById('cite-copy').focus();
+      });
+    });
+    document.getElementById('cite-close').addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+    document.getElementById('cite-copy').addEventListener('click', function () {
+      var text = pre.textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { say('Copied'); }, function () { say('Select the text and press Ctrl+C'); });
+      } else { say('Select the text and press Ctrl+C'); }
+    });
+    document.getElementById('cite-download').addEventListener('click', function () {
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([pre.textContent + '\n'], { type: 'application/x-bibtex' }));
+      a.download = key + '.bib';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    });
+  }
 })();

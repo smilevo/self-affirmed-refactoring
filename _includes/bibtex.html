@@ -1,0 +1,12 @@
+{%- assign b = include.paper -%}
+{%- assign key = b.slug | default: b.title | slugify | truncate: 24, '' -%}
+{%- assign lb = '{' -%}{%- assign rb = '}' -%}
+{%- capture bibtex -%}@{{ b.bibtype }}{{ lb }}{{ key }}{{ b.year }},
+  title     = {{ lb }}{{ lb }}{{ b.title }}{{ rb }}{{ rb }},
+  author    = {{ lb }}{{ b.authors | join: ' and ' }}{{ rb }},
+  {% if b.bibtype == 'article' %}journal   = {{ lb }}{{ b.venue }}{{ rb }},{% else %}booktitle = {{ lb }}{{ b.venue }}{{ rb }},{% endif %}
+  year      = {{ lb }}{{ b.year }}{{ rb }}{% if b.publisher %},
+  publisher = {{ lb }}{{ b.publisher }}{{ rb }}{% endif %}{% if b.doi %},
+  doi       = {{ lb }}{{ b.doi }}{{ rb }}{% endif %}
+{{ rb }}{%- endcapture -%}
+{{- bibtex | strip -}}

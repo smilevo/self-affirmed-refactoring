@@ -132,6 +132,15 @@ h3 { font-size: 1.15rem; margin: 0 0 .4em; }
 .paper-body table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
 .paper-body th, .paper-body td { border: 1px solid var(--line); padding: .4rem .6rem; text-align: left; }
 
+/* cite dialog */
+.cite-dialog { width: min(720px, calc(100% - 2rem)); border: 0; border-radius: 12px; padding: 1.2rem 1.3rem; box-shadow: 0 10px 40px rgba(16,24,40,.3); color: var(--text); }
+.cite-dialog::backdrop { background: rgba(16,24,40,.55); }
+.cite-title { margin: 0 0 .7rem; font-size: 1.15rem; }
+.cite-dialog .bibtex { margin: 0; max-height: 50vh; overflow: auto; }
+.cite-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: .5rem; margin-top: .9rem; }
+.cite-actions .copy-status { margin-right: auto; margin-left: 0; }
+.card-links .btn { line-height: 1.3; }
+
 /* footer */
 .site-footer { background: var(--soft); border-top: 1px solid var(--line); margin-top: 2rem; padding: 1.6rem 0; font-size: .95rem; }
 .footer-inner p { margin: .3rem 0; }
