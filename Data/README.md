@@ -63,6 +63,11 @@ Page: [`ESEM19_index.html`](../ESEM19_index.html).
 | `Commit_InternalQA_Filtered.sql` | MySQL dump (phpMyAdmin) with table `iqa(URL, CommitID, IQA)`: commits containing internal quality attributes |
 | `Commits_InternalQA_Refactorings.sql` | MySQL dump with the same table layout: refactoring operations per commit |
 | `Metrics_Values_IQA.xlsx` | One sheet per quality attribute and metric (for example `Coupling-CBO`, `Complexity-WMC`, `Inheritance-DIT`, `Size-LOC`), each with `Before Refactoring` and `After Refactoring` columns |
+| `Script-dr.zip` | Scripts used in this study (`remaining_commits.py`, `remaining_refactoring_unique.py`, `remaining_code_entity_and_metric.py`, `remaining_vcs_systems_and_projects.py`). `dr` stands for "directory" |
+| `StatisticalTest-dr.zip` | `StatisticalTest.csv` and Wilcoxon test material for this study. Identical to `StatisticalTest.zip` |
+
+The metric values were computed with the [CK tool](https://github.com/mauricioaniche/ck)
+by checking out the commits before and after each refactoring.
 
 Related file in the repo root: [`commit_InternalQA_Refactorings.csv`](../commit_InternalQA_Refactorings.csv)
 (4,850 rows; columns `AppURL`, `RefCommitID`, `Quality Attribute`,
@@ -71,8 +76,7 @@ abstraction (1,334), coupling (554), complexity (524), size (328). Some rows
 carry two attributes (for example `complexity & coupling`).
 
 **TODO(authors):** how `Commit_InternalQA_Filtered.sql` and
-`Commits_InternalQA_Refactorings.sql` differ (same size, different content),
-and which metric tool produced the values.
+`Commits_InternalQA_Refactorings.sql` differ (same size, different content).
 
 ## JSS 2021 — SAR classification
 
@@ -160,7 +164,6 @@ refactoring).
 | `refactoring-review/Data/RQ2.csv` | MSR 2022 | Columns `index`, `id`, `url`, `Category`: 1,000 OpenStack reviews with their qualitative category labels |
 | `Script.zip` | MSR 2022, IST 2024, IST 2025 | (identical copy in `refactoring-review/Data/`) Python scripts and notebooks for mining repositories and code reviews (`code_review_miner.py`, `repository_miner.py`, analysis notebooks, `README.txt` with run instructions) |
 | `StatisticalTest.zip` | IST 2025 | `StatisticalTest.csv` and Wilcoxon test material |
-| `StatisticalTest-dr.zip`, `Script-dr.zip` | not linked from any page | Variants with a `-dr` suffix. `StatisticalTest-dr.zip` is identical to `StatisticalTest.zip`. `Script-dr.zip` holds different scripts (`remaining_commits.py`, `remaining_refactoring_unique.py`, and others). **TODO(authors):** what "dr" stands for and which paper uses them |
 | `refactoring-review/Data/` | MSR 2022 | Also holds `Survey.pdf`, `Transcript.pdf`, the taxonomy PDFs, and figures |
 
 The IST 2025 refactoring commits and metric values are hosted externally
@@ -184,10 +187,10 @@ These sit in the repository root, not in `Data/`.
 | `commit_with_refactor_keyword.csv` | 33,301 | Commit messages only. Same row count as the `_update` file, but the contents differ |
 | `commit_without_keyword_refactor.csv` | 397,184 | Commit messages only. Fewer rows than the `_update` file (400,532) |
 | `commit_InternalQA_Refactorings.csv` | 4,850 | See [ESEM 2019](#esem-2019--refactoring-and-design-metrics) |
-| `pattern.csv` | 90 | Columns `id`, `value`. A hierarchy of textual patterns (for example `pattern.RefactoringMotivation-RelatedPattern.UseBetterName`) with a number on many rows, apparently an occurrence count. [`pattern.PNG`](../pattern.PNG) shows the pattern tree |
+| `pattern.csv` | 90 | Columns `id`, `value`. The textual patterns of refactoring keywords found in commit messages, organized as a hierarchy (for example `pattern.RefactoringMotivation-RelatedPattern.UseBetterName`); many rows carry a number, apparently an occurrence count. [`pattern.PNG`](../pattern.PNG) shows the pattern tree |
 
 **TODO(authors):** which version of each commit set is current, and what
-`pattern.csv`'s numbers count.
+the numbers in `pattern.csv` count.
 
 ## Examples and figures
 
@@ -199,9 +202,9 @@ These sit in the repository root, not in `Data/`.
   (`CaseStudy1.html` to `CaseStudy5.html`).
 - `Data/IST_extensionpackage.pdf`: extension package linked from
   [`index2.html`](../index2.html).
-- `CommitDate.xlsx`: two sheets of about 805 rows each, with no header
-  labels. **TODO(authors):** document what they contain and which paper uses
-  them.
+- `CommitDate.xlsx`: the date on which each commit was committed in the
+  project's development history (two sheets of about 805 rows each, with no
+  header labels). **TODO(authors):** which paper uses it.
 
 ## Notes on duplicates and data quirks
 
