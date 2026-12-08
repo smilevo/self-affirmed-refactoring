@@ -1,0 +1,98 @@
+---
+title: "How to Refactor this Code? An Exploratory Study on Developer-ChatGPT Refactoring Conversations"
+short: "MSR 2024"
+year: 2024
+category: "core"
+type: "conference-paper"
+bibtype: "inproceedings"
+venue: "Mining Software Repositories (MSR)"
+doi: "10.1145/3643991.3645081"
+permalink: "/MSR24_index.html"
+authors:
+  - "Eman Abdullah AlOmar"
+  - "Anushkrishna Venkatakrishnan"
+  - "Mohamed Wiem Mkaouer"
+  - "Christian D. Newman"
+  - "Ali Ouni"
+topics: [llm]
+links:
+  preprint: "/Preprint/MSR24-preprint.pdf"
+  publisher: "https://dl.acm.org/doi/abs/10.1145/3643991.3645081"
+data:
+  - label: "DevGPT pipeline (Jupyter Notebook file)"
+    url: "https://github.com/AnonymousResearcherSubmission/devgpt-pipeline"
+  - label: "Extracted data from DevGPT (SQLite database)"
+    url: "https://drive.google.com/drive/folders/1p7Svf66c8bmksNF8xgLfiugnblF8SO4q?usp=sharing"
+---
+<p>Large Language Models (LLMs), like ChatGPT, have gained widespread popularity and usage in various software engineering tasks,
+including refactoring, testing, code review, and program comprehension. Despite recent studies delving into refactoring documentation in commit messages, issues, and code review, little is known
+about how developers articulate their refactoring needs when interacting with ChatGPT. In this paper, our aim is to explore the
+developer-ChatGPT refactoring conversations to better understand
+what developers identify areas for improvement in code and how
+ChatGPT addresses developers’ needs. Our approach relies on text
+mining refactoring-related conversations from 17,913 ChatGPT
+prompts and responses, and investigating developers’ explicit refactoring intention. Our results reveal that (1) developer-ChatGPT conversations commonly involve generic and specific terms/phrases; (2)
+developers often make generic refactoring requests, while ChatGPT
+typically includes the refactoring intention; and (3) various learning
+settings when prompting ChatGPT in the context of refactoring. We
+envision that our findings contribute to a broader understanding of
+the collaboration between developers and AI models in the context
+of code refactoring, with implications for model improvement, tool
+development, and best practices in software engineering.</p>
+<div class="container">
+  <div class="row">
+    <div class="col-sm-12">
+      <div class="panel panel-danger">
+        <div class="panel-heading">  Example of a ChatGPT conversation in the context of GitHub issue about refactoring.</div>
+        <div class="panel-body"><img src="/Images/MSR-Example.png" class="img-responsive" style="width:95%" alt="Example of a ChatGPT conversation in the context of GitHub issue about refactoring."></div>
+        <div class="panel-footer"></div>
+      </div>
+    </div>
+  </div>
+</div>
+<h2> Example of a ChatGPT conversation in the context of improving internal quality attributes</h2>
+<div class="container">
+  <div class="row">
+    <div class="col-sm-4">
+        <div class="panel-heading">  Prompt</div>
+        <div class="panel-body"><img src="/Images/Prompt_redundancy.png" class="img-responsive" style="width:95%" alt="Prompt"></div>
+    </div>
+        <div class="col-sm-4">
+        <div class="panel-heading">  Response</div>
+        <div class="panel-body"><img src="/Images/Response_dependency.png" class="img-responsive" style="width:95%" alt="Response"></div>
+    </div>
+  </div>
+</div>
+<h2> Example of a ChatGPT conversation in the context of improving external quality attributes</h2>
+<div class="container">
+  <div class="row">
+    <div class="col-sm-4">
+        <div class="panel-heading">  Prompt</div>
+        <div class="panel-body"><img src="/Images/Prompt_readability.png" class="img-responsive" style="width:95%" alt="Prompt"></div>
+    </div>
+        <div class="col-sm-4">
+        <div class="panel-heading">  Response</div>
+        <div class="panel-body"><img src="/Images/Response_readability.png" class="img-responsive" style="width:95%" alt="Response"></div>
+    </div>
+  </div>
+</div>
+<h2> Example of a ChatGPT conversation in the context of removing code smells</h2>
+<div class="container">
+  <div class="row">
+    <div class="col-sm-4">
+        <div class="panel-heading">  Prompt</div>
+        <div class="panel-body"><img src="/Images/Prompt_codesmell.png" class="img-responsive" style="width:95%" alt="Prompt"></div>
+    </div>
+        <div class="col-sm-4">
+        <div class="panel-heading">  Response</div>
+        <div class="panel-body"><img src="/Images/Response_codesmell.png" class="img-responsive" style="width:95%" alt="Response"></div>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+<footer class="container-fluid text-center">
+</footer>
+    <script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','../../www.google-analytics.com/analytics.js','ga');ga('create','UA-180076082-1','auto');ga('send','pageview');</script>
+</body>
+</html
