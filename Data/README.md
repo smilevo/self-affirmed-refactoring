@@ -50,8 +50,22 @@ columns, `CommitID` and `Commit Message`.
 | `commit_ExternalQA_update.csv` | 6,776 | Commits whose messages mention external quality attributes |
 | `commit_CodeSmell_update.csv` | 471 | Commits whose messages mention code smells |
 
-**TODO(authors):** the project sample (3,795 projects, per the paper) and the
-keyword/pattern matching procedure used to build these sets.
+**How the sets were built.** The study used the Allamanis benchmark of GitHub
+Java projects. Refactoring Miner identified 1,208,970 refactoring operations
+across 3,795 projects. For pattern extraction, the authors searched commit
+messages for `refactor*` (including forms such as "refactoring"), then manually
+grouped semantically similar words and phrases and iteratively searched for
+additional patterns without "refactor". They report reading 58,131 commit
+messages and identifying 87 patterns. The first `refactor*` search returned
+33,301 messages, which matches the "refactor" keyword CSV above. The paper does
+not specify every implementation detail of the matching, such as case
+sensitivity or token boundaries.
+
+**Data quality note.** Some messages in these files were replaced by the
+placeholder `#NAME?`, which looks like a spreadsheet formula error: 465 rows in
+`commit_with_refactor_keyword_update.csv`, 89 in `commit_ExternalQA_update.csv`
+and 6 in `commit_CodeSmell_update.csv`. The same placeholder appears in the
+matching root-level files (see [Top-level CSV files](#top-level-csv-files)).
 
 ## ESEM 2019 — refactoring and design metrics
 
@@ -75,8 +89,12 @@ Related file in the repo root: [`commit_InternalQA_Refactorings.csv`](../commit_
 abstraction (1,334), coupling (554), complexity (524), size (328). Some rows
 carry two attributes (for example `complexity & coupling`).
 
-**TODO(authors):** how `Commit_InternalQA_Filtered.sql` and
-`Commits_InternalQA_Refactorings.sql` differ (same size, different content).
+The two SQL files have the same schema and the same row data. After removing
+the phpMyAdmin `Generation Time` line, their contents are byte-for-byte
+identical. Their dump dates differ (`Commits_InternalQA_Refactorings.sql`:
+April 11, 2019; `Commit_InternalQA_Filtered.sql`: June 14, 2019), and the ESEM
+page describes them differently, but they hold the same dataset in this
+snapshot.
 
 ## JSS 2021 — SAR classification
 
@@ -184,13 +202,16 @@ These sit in the repository root, not in `Data/`.
 | `commit_CodeSmell.csv` | 471 | Commit messages only (column `Commit message`); same rows, same order as `Data/commit_CodeSmell_update.csv` without the `CommitID` |
 | `commit_ExternalQA.csv` | 6,776 | Same, matching `Data/commit_ExternalQA_update.csv` |
 | `commit_InternalQA.csv` | 2,356 | Same, matching `Data/commit_InternalQA_update.csv` |
-| `commit_with_refactor_keyword.csv` | 33,301 | Commit messages only. Same row count as the `_update` file, but the contents differ |
-| `commit_without_keyword_refactor.csv` | 397,184 | Commit messages only. Fewer rows than the `_update` file (400,532) |
+| `commit_with_refactor_keyword.csv` | 33,301 | Commit messages only. Same row count as the `_update` file; 454 messages are the placeholder `#NAME?` here versus 465 in the `_update` file, and otherwise the rows match in order |
+| `commit_without_keyword_refactor.csv` | 397,184 | Commit messages only. A subset of the `_update` file (400,532 rows): every message here is also in the `_update` file, which has 3,348 additional rows, and the row order differs |
 | `commit_InternalQA_Refactorings.csv` | 4,850 | See [ESEM 2019](#esem-2019--refactoring-and-design-metrics) |
-| `pattern.csv` | 90 | Columns `id`, `value`. The textual patterns of refactoring keywords found in commit messages, organized as a hierarchy (for example `pattern.RefactoringMotivation-RelatedPattern.UseBetterName`); many rows carry a number, apparently an occurrence count. [`pattern.PNG`](../pattern.PNG) shows the pattern tree |
+| `pattern.csv` | 90 | Columns `id`, `value`. The textual patterns of refactoring keywords found in commit messages, organized as a hierarchy (for example `pattern.RefactoringMotivation-RelatedPattern.UseBetterName`); many rows carry a number that appears to be a pattern occurrence count (the paper ranks patterns by their occurrences in commit messages, but neither the paper nor the figure defines the exact counting unit; **TODO(authors):** confirm). [`pattern.PNG`](../pattern.PNG) shows the pattern tree |
 
-**TODO(authors):** which version of each commit set is current, and what
-the numbers in `pattern.csv` count.
+The IWoR page links the `_update.csv` files, so those are the page-designated
+versions. The root-level InternalQA, ExternalQA, and CodeSmell files contain the
+same messages in the same order as their `_update` versions, without the commit
+IDs. This document treats the `_update` files as the linked release and makes
+no claim beyond that.
 
 ## Examples and figures
 
@@ -202,9 +223,12 @@ the numbers in `pattern.csv` count.
   (`CaseStudy1.html` to `CaseStudy5.html`).
 - `Data/IST_extensionpackage.pdf`: extension package linked from
   [`index2.html`](../index2.html).
-- `CommitDate.xlsx`: the date on which each commit was committed in the
-  project's development history (two sheets of about 805 rows each, with no
-  header labels). **TODO(authors):** which paper uses it.
+- `CommitDate.xlsx`: for each of the 800 projects, the latest commit date
+  (author date) in its development history. Sheet 1 gives the difference in
+  days to 2019-12-31; sheet 2 checks whether the date falls within
+  2016-01-01 to 2019-12-31 (597 projects inside, 203 outside). The 800 project
+  names match `projectctt.csv`, the ESWA 2020 project list, so ESWA 2020 is the
+  likely associated paper, though the workbook is not linked from its page.
 
 ## Notes on duplicates and data quirks
 
@@ -213,8 +237,11 @@ the numbers in `pattern.csv` count.
 - `Data/StatisticalTest.zip` and `Data/StatisticalTest-dr.zip` are identical
   files. `Script.zip` and `Script-dr.zip` are not.
 - `Data/Commit_InternalQA_Filtered.sql` and
-  `Data/Commits_InternalQA_Refactorings.sql` are the same size but differ in
-  content (different dump dates).
+  `Data/Commits_InternalQA_Refactorings.sql` differ only in the phpMyAdmin
+  dump timestamp; the data is identical.
+- Several commit-message files contain the literal placeholder `#NAME?` in
+  place of some messages (see [IWoR 2019](#iwor-2019--commit-message-sets)).
+  Filter these out before text analysis.
 - `Data/Project_CommitId.csv` has no header row.
 - `Data/Commit_Before_After_Refactorings.csv` has a misspelled column
   (`isAfterRefacotring`) and a trailing space in `AppURL `. Keep this in mind
