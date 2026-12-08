@@ -6,7 +6,7 @@ baseurl: /self-affirmed-refactoring
 repository: smilevo/self-affirmed-refactoring
 
 # Google Analytics 4 measurement ID (for example G-XXXXXXXXXX). Leave empty to disable tracking.
-google_analytics: ""
+google_analytics: "G-LLNHS5DT91"
 
 markdown: kramdown
 
