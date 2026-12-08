@@ -1,0 +1,59 @@
+---
+title: "On the Documentation of Refactoring Types"
+short: "ASE Journal 2021"
+year: 2021
+category: "core"
+type: "article"
+bibtype: "article"
+venue: "Automated Software Engineering"
+doi: "10.1007/s10515-021-00314-w"
+permalink: "/ASE20_index.html"
+authors:
+  - "Eman Abdullah AlOmar"
+  - "Jiaqian Liu"
+  - "Kenneth Addo"
+  - "Mohamed Wiem Mkaouer"
+  - "Christian D. Newman"
+  - "Ali Ouni"
+  - "Zhe Yu"
+topics: [commit-messages, ml]
+links:
+  preprint: "/Preprint/ASEj21-preprint.pdf"
+  publisher: "https://link.springer.com/article/10.1007/s10515-021-00314-w"
+data:
+  - label: "Refactoring Types Prediction"
+    url: "/Data/RefactoringTypes.csv"
+  - label: "Automated Refactoring Types Prediction (Web Service)"
+    url: "/Data/Refactoring_Types_WebService.xlsx"
+  - label: "Inconsistencies Types (Web Service)"
+    url: "/Data/Inconsistency%20Types.zip"
+more:
+  - label: "Experiment"
+    url: "/ASE20_Experiment.html"
+---
+<p>In this study, we propose an approach to
+challenges the ability of refactoring documentation,
+written in commit messages, to adequately predict the refactoring
+types, performed in code changes at the commit level. Specifically, we combine the N-Gram TF-IDF feature selection with multiclass classifiers to build our model.
+We challenge our model using a total of 5004 commit messages extracted from well engineered open-source projects.</p>
+      <p>More specifically, the research questions that we investigated are:</p>
+	  <p><strong>RQ1. How effective is our supervised learning in predicting
+the type of refactoring?</strong></p>
+<p>We performed an automatic
+approach to predict the refactoring
+types to determine if the classification
+using machine learning techniques can result in high accuracy.</p>
+<p><strong>RQ2. How do our model compare with keyword-based
+classification?</strong></p>
+<p>Answering this research question would shed light on whether the prediction
+of refactoring types is a learning problem. We hypothesize that
+if learning algorithms cannot outperform a string matching
+algorithm, then there is no need for proposing such framework.</p>
+	  <p><strong>RQ3. What are the frequent terms utilized by developers when documenting refactoring types?</strong></p>
+<p>This research question examines the textual content of the commit messages to determine the frequent refactoring types-related terminology developers utilize when documenting their refactoring activity.</p>
+<p><strong>RQ4. How useful is our approach in analyzing the inconsistency types between source code and  documentation?</strong></p>
+<p>Because inconsistencies between source code and its documentation can affect software comprehensibility and maintainability, this research question aims at exploring the frequency of different inconsistency types that might help in reporting any early inconsistency between refactoring types detected by refactoring detector tools and their documentation.</p>
+<div class="videos-container">
+                <h3 style="text-decoration: underline">How to use our deployed Azure web service?</h3>
+				<iframe width="550" height="305" src="https://www.youtube.com/embed/Pf9J2I_7ejc" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>

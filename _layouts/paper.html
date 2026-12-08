@@ -1,0 +1,68 @@
+---
+layout: default
+---
+{% assign bp = site.baseurl | append: '/' %}
+{% capture body_src %}src="{{ bp }}{% endcapture %}
+{% capture body_href %}href="{{ bp }}{% endcapture %}
+<article class="wrap paper">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">Home</a> <span aria-hidden="true">/</span>
+    {% if page.category == 'other' %}<a href="{{ '/index2.html' | relative_url }}">Other research</a>{% else %}<a href="{{ '/#research' | relative_url }}">Research</a>{% endif %}
+  </nav>
+
+  <header class="paper-head">
+    <p class="card-meta">
+      <span class="badge">{{ page.short | default: page.year }}</span>
+      {% for t in page.topics %}<span class="tag">{{ site.data.topics[t] | default: t }}</span>{% endfor %}
+    </p>
+    <h1>{{ page.title }}</h1>
+    {% if page.authors %}<p class="authors">{{ page.authors | join: ", " }}</p>{% endif %}
+    {% if page.venue %}<p class="venue">{{ page.venue }}{% if page.year %}, {{ page.year }}{% endif %}{% if page.publisher %} ({{ page.publisher }}){% endif %}</p>{% endif %}
+    <p class="paper-actions">
+      {% if page.links.publisher %}<a class="btn" href="{{ page.links.publisher }}">Publisher page</a>{% endif %}
+      {% if page.links.preprint %}<a class="btn btn-ghost" href="{{ page.links.preprint | relative_url }}">Preprint (PDF)</a>{% endif %}
+      {% if page.links.video %}<a class="btn btn-ghost" href="{{ page.links.video }}">Video</a>{% endif %}
+      {% if page.doi %}<a class="btn btn-ghost" href="https://doi.org/{{ page.doi }}">DOI</a>{% endif %}
+    </p>
+  </header>
+
+  <div class="paper-body">
+    {{ content | replace: 'src="/', body_src | replace: 'href="/', body_href }}
+  </div>
+
+  {% assign ndata = page.data | size %}
+  {% assign nmore = page.more | size %}
+  {% if ndata > 0 or nmore > 0 %}
+  <section class="section" id="data" aria-labelledby="data-h">
+    <h2 id="data-h">Data and artifacts</h2>
+    <ul class="link-list">
+      {% for d in page.data %}
+      <li><a href="{% if d.url contains '://' %}{{ d.url }}{% else %}{{ d.url | relative_url }}{% endif %}">{{ d.label }}</a></li>
+      {% endfor %}
+      {% for d in page.more %}
+      <li><a href="{% if d.url contains '://' %}{{ d.url }}{% else %}{{ d.url | relative_url }}{% endif %}">{{ d.label }}</a></li>
+      {% endfor %}
+    </ul>
+    <p class="muted">A description of every dataset file is in the <a href="https://github.com/{{ site.repository }}/blob/master/Data/README.md">data README</a>.</p>
+  </section>
+  {% endif %}
+
+  {% if page.authors and page.bibtype %}
+  <section class="section" id="cite" aria-labelledby="cite-h">
+    <h2 id="cite-h">Cite this paper</h2>
+    {% assign key = page.slug | default: page.title | slugify | truncate: 24, '' %}
+    {% assign lb = '{' %}{% assign rb = '}' %}
+    {% capture bib %}@{{ page.bibtype }}{{ lb }}{{ key }}{{ page.year }},
+  title     = {{ lb }}{{ lb }}{{ page.title }}{{ rb }}{{ rb }},
+  author    = {{ lb }}{{ page.authors | join: ' and ' }}{{ rb }},
+  {% if page.bibtype == 'article' %}journal   = {{ lb }}{{ page.venue }}{{ rb }},{% else %}booktitle = {{ lb }}{{ page.venue }}{{ rb }},{% endif %}
+  year      = {{ lb }}{{ page.year }}{{ rb }}{% if page.publisher %},
+  publisher = {{ lb }}{{ page.publisher }}{{ rb }}{% endif %}{% if page.doi %},
+  doi       = {{ lb }}{{ page.doi }}{{ rb }}{% endif %}
+{{ rb }}{% endcapture %}
+    <pre class="bibtex" id="bibtex"><code>{{ bib | strip | escape }}</code></pre>
+    <button class="btn btn-small" type="button" data-copy="#bibtex">Copy BibTeX</button>
+    <span class="copy-status" role="status" aria-live="polite"></span>
+  </section>
+  {% endif %}
+</article>

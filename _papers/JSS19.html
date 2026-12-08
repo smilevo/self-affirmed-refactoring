@@ -1,0 +1,60 @@
+---
+title: "Toward the Automatic Classification of Self-Affirmed Refactoring"
+short: "JSS 2021"
+year: 2021
+category: "core"
+type: "article"
+bibtype: "article"
+venue: "Journal of Systems and Software"
+permalink: "/JSS19_index.html"
+authors:
+  - "Eman Abdullah AlOmar"
+  - "Mohamed Wiem Mkaouer"
+  - "Ali Ouni"
+topics: [commit-messages, ml]
+links:
+  preprint: "/Preprint/JSS19-preprint.pdf"
+  publisher: "https://www.sciencedirect.com/science/article/pii/S016412122030217X"
+  video: "https://www.youtube.com/watch?v=2wsnDOFm40Y"
+data:
+  - label: "SAR Classification"
+    url: "/Data/SARClassification.csv"
+  - label: "Quality Issues Classification"
+    url: "/Data/QualityIssuesClassification.csv"
+  - label: "Automated SAR Classification (Web Service)"
+    url: "/Data/SAR_Classification_WebService.xlsx"
+  - label: "Automated Quality Issues Classification (Web Service)"
+    url: "/Data/Quality_Issues_WebService.xlsx"
+more:
+  - label: "Experiment"
+    url: "/JSS19_Experiment.html"
+---
+<p>In this study, we propose a two-step approach to first
+identify whether a commit describes developer-related refactoring events, then to classify it according to the refactoring common
+categories. Specifically, we combine the N-Gram TF-IDF feature selection with binary and multiclass classifiers to build our model.
+We challenge our model using a total of 2867 commit messages extracted from well engineered open-source projects.</p>
+      <p>More specifically, the research questions that we investigated are:</p>
+	  <p><strong>RQ1. Is it possible to accurately perform two-class and
+multiclass SAR classification using our machine learning
+technique?</strong></p>
+<p>We performed an automatic
+approach to classify SAR to determine if the classification
+using machine learning techniques can result in high accuracy.</p>
+<p><strong>RQ2. How effective is our machine learning approach in
+classifying SAR?</strong></p>
+<p>Answering this research question would shed light on whether the classification
+of SAR is a learning problem. We hypothesize that
+if learning algorithms cannot outperform a String matching
+algorithm, then there is no need for proposing such framework.</p>
+<p><strong>RQ3. How much training dataset is needed to effectively classify self-affirmed refactoring?</strong></p>
+<p>After assessing the accuracy of our approach in classifying
+SAR commits, we want to investigate the amount of training
+data that is needed to effectively classify SAR. Our approach
+will be easily extended if a small dataset can be used for SAR
+identification. On the other hand, if a large number of commits
+are required, then our approach requires considerable time and
+effort.</p>
+<div class="videos-container">
+                <h3 style="text-decoration: underline">How to use our deployed Azure web service?</h3>
+				<iframe width="550" height="305" src="https://www.youtube.com/embed/KUZ4bU-ReOo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>

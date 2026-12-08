@@ -1,1 +1,34 @@
-theme: jekyll-theme-minimal
+title: Self-Affirmed Refactoring
+tagline: Research, datasets and replication packages on how developers document their own refactoring
+description: Papers, datasets, and replication packages from the Self-Affirmed Refactoring (SAR) research project on how developers document their refactoring activities.
+url: https://smilevo.github.io
+baseurl: /self-affirmed-refactoring
+repository: smilevo/self-affirmed-refactoring
+
+# Google Analytics 4 measurement ID (for example G-XXXXXXXXXX). Leave empty to disable tracking.
+google_analytics: ""
+
+markdown: kramdown
+
+collections:
+  papers:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+      type: papers
+    values:
+      layout: paper
+
+exclude:
+  - README.md
+  - LICENSE
+  - LICENSE-DATA.md
+  - CITATION.cff
+  - scripts
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - WARP.md

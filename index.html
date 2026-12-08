@@ -1,486 +1,95 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-180076082-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-180076082-1');
-</script>
-
-  <title>Self-Affirmed Refactoring Website</title>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-<link rel="stylesheet" href="https://www.w3schools.com/lib/w3-theme-black.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <style>
-    /* Remove the navbar's default margin-bottom and rounded borders */ 
-    .navbar {
-      margin-bottom: 0;
-      border-radius: 0;
-    }
-      /* Set height of the grid so .sidenav can be 100% (adjust as needed) */
-    .row.content {height: 1700px}
-	
-	/* Set gray background color and 100% height */
-    .sidenav {
-      padding-top: 20px;
-      background-color: #f1f1f1;
-      height: 100%;
-    }
-	
-    /* Add a gray background color and some padding to the footer */
-    footer {
-      background-color: #f2f2f2;
-      padding: 25px;
-    }
-    
-  .carousel-inner img {
-      width: 50%; /* Set width to 100% */
-      margin: auto;
-      min-height:50px;
-  }
-/* Hide the carousel text when the screen is less than 600 pixels wide */
-  @media (max-width: 600px) {
-    .carousel-caption {
-      display: none; 
-    }
-	 /* On small screens, set height to 'auto' for sidenav and grid */
-    @media screen and (max-width: 767px) {
-      .sidenav {
-        height: auto;
-        padding: 15px;
-      }
-      .row.content {height:auto;}
-	
- 
-  }
-
-  </style>
-</head>
-<body>
-
-<nav class="navbar navbar-inverse">
-  <div class="container-fluid">
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>                        
-      </button>
-      <a class="navbar-brand" href="#"></a>
+---
+layout: default
+title: Self-Affirmed Refactoring
+description: Papers, datasets, and replication packages on how developers document their own refactoring activities (self-affirmed refactoring).
+---
+{% assign core = site.papers | where: "category", "core" | sort: "year" | reverse %}
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">Research project</p>
+      <h1>Self-Affirmed Refactoring</h1>
+      <p class="lead"><strong>Self-affirmed refactoring (SAR)</strong> is when developers document their own refactoring activities, for example in commit messages, issues, and code reviews. It tells us why developers refactor, how they do it, and what they expect to gain, in the code authors' own words.</p>
+      <p class="hero-actions">
+        <a class="btn" href="#research">Browse {{ core | size }} papers</a>
+        <a class="btn btn-ghost" href="#data">Datasets and replication</a>
+      </p>
     </div>
-	<div class="collapse navbar-collapse" id="myNavbar">
-      <ul class="nav navbar-nav">
-        <li class="active"><a href="index.html">Core Research</a></li>
-        <li class="active"><a href="index2.html">Other Research</a></li>
-        <li class="active"><a href="https://mkaouer.net/" target="_blank">SMILEVO</a></li>
-      </ul>
-    </div>
+    <img class="hero-img" src="{{ '/Images/SAR.PNG' | relative_url }}" alt="Word cloud of the keywords and phrases developers use to document refactoring" width="320" height="320">
   </div>
-</nav>
+</section>
 
- <div id="sidebar" class="left">
-		
-		
-       <div id="main" class="right">
+<section class="wrap section" id="examples" aria-labelledby="examples-h">
+  <h2 id="examples-h">What does SAR look like?</h2>
+  <p>Real commit messages from our labeled dataset. A commit is self-affirmed when its message says the developer is refactoring or cleaning up code.</p>
+  <ul class="examples">
+    {% for ex in site.data.examples %}
+    <li class="example {% if ex.sar %}is-sar{% else %}is-not{% endif %}">
+      <q>{{ ex.text }}</q>
+      <span class="badge {% if ex.sar %}badge-sar{% else %}badge-not{% endif %}">{{ ex.label }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
 
-<div id="myCarousel" class="carousel slide" data-ride="carousel">
-    <!-- Indicators -->
-    <ol class="carousel-indicators">
-      <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
-      <li data-target="#myCarousel" data-slide-to="1"></li>
-    </ol>
-
-    <!-- Wrapper for slides -->
-
-    <div class="carousel-inner" role="listbox">
-
-      <div class="item active">
-        <img src="./Images/SAR.PNG" height="200" width="200" alt="Image">
-        <div class="carousel-caption">
-          <h3></h3>
-          <p></p>
-        </div>      
-      </div>
-
-      <div class="item">
-        <img src="./Images/phd.jpg" height="400" width="400" alt="Image">
-        <div class="carousel-caption">
-          <h3>PhD defended!</h3>
-          <p>Congratulations Dr. Eman Abdullah AlOmar for successfully defending your Ph.D. thesis! Her work on understanding developers' perception of refactoring has been published in several venues (ICSE, FSE, ESEM, JSS, IST, ESWA...). You’ve worked hard, come far, and finally PHinisheD! You made everyone proud of you!</p>
-        </div>      
-      </div>
-
-      <div class="item">
-        <img src="./Images/msr22_02.jpg" height="400" width="400" alt="Image">
-        <div class="carousel-caption">
-          <h3>MSR 2022</h3>
-          <p>Eman presenting her MSR technical paper about review of refactored code</p>
-        </div>      
-      </div>
-
-      <div class="item">
-      <img src="./Images/msr22_01.jpg" height="400" width="400" alt="Image">
-        <div class="carousel-caption d-none d-md-block">
-          <h5>MSR 2022</h5>
-          <p>4 (+1 missing) authors, 4 countries, 4 universities, 1 spiRIT. We got the Mining Challenge best paper award!</p>
-        </div>
-    </div>
-
-
+<section class="wrap section" id="start" aria-labelledby="start-h">
+  <h2 id="start-h">Start here</h2>
+  <div class="grid grid-3">
+    {% assign s1 = site.papers | where: "short", "IWoR 2019" | first %}
+    {% assign s2 = site.papers | where: "short", "JSS 2021" | first %}
+    {% assign s3 = site.papers | where: "short", "CASCON 2025" | first %}
+    <a class="card start-card" href="{{ s1.url | relative_url }}"><span class="badge">The original study</span><h3>{{ s1.title }}</h3><p>How developers document refactoring in commit messages, and the patterns they use.</p></a>
+    <a class="card start-card" href="{{ s2.url | relative_url }}"><span class="badge">Automation</span><h3>{{ s2.title }}</h3><p>A machine learning model that classifies refactoring documentation automatically.</p></a>
+    <a class="card start-card" href="{{ s3.url | relative_url }}"><span class="badge">Latest</span><h3>{{ s3.title }}</h3><p>How developers and ChatGPT talk about refactoring, and which prompts work best.</p></a>
   </div>
+</section>
 
-
-   
-
-</div>
-
-    
-
-    <!-- Left and right controls -->
-    <a class="left carousel-control" href="#myCarousel" role="button" data-slide="prev">
-      <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
-      <span class="sr-only">Previous</span>
-    </a>
-    <a class="right carousel-control" href="#myCarousel" role="button" data-slide="next">
-      <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
-      <span class="sr-only">Next</span>
-    </a>
-</div>
-
-
-<!-- Sidebar 
-<nav class="w3-sidebar w3-bar-block w3-collapse w3-large w3-theme-l5" id="mySidebar">
-  <a href="javascript:void(0)" onclick="w3_close()" class="w3-right w3-xlarge w3-padding-large w3-hover-black w3-hide-large" title="Close Menu">
-    <i class="fa fa-remove"></i>
-  </a>
-  <h4 class="w3-bar-item"><b></b></h4>
-  <a class="w3-bar-item w3-button w3-hover-black" href="#"></a>
-  <a class="w3-bar-item w3-button w3-hover-black" href="#"></a>
-  <a class="w3-bar-item w3-button w3-hover-black" href="#"></a>
-  <a class="w3-bar-item w3-button w3-hover-black" href="#"></a>
-</nav>
-
-<!-- Overlay effect when opening sidebar on small screens 
-<div class="w3-overlay w3-hide-large" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>-->
-<!-- Main content: shift it to the right by 250 pixels when the sidebar is visible -->
-<div class="w3-main" style="margin-left:250px">
-
-  <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal">Welcome to the Self-Affirmed Refactoring (SAR) Project webpage!</h1>
-      <p><strong>SAR</strong> refers to developers documentation if their refactoring activities. <strong>SAR</strong> is key to understanding various aspects of refactoring, including the motivation, and procedure, and the consequences of the performed code change. All are documented by the code authors themselves.</p>
-      <p>This website contains all the research related to <strong>SAR</strong>. You will find all papers, artifacts, datasets, and scripts we publicly share for replication and extension. If you have questions please email us at ealomar@stevens.edu or mwmvse@rit.edu</p>
-      <p>Feel free to visit our other <a href="https://smilevo.github.io/self-affirmed-refactoring/index2.html"  style="color:blue;">research</a> or projects: <a href="https://mkaouer.net/project/" target="_blank">https://mkaouer.net/project/</a></p>
-    
-      </div>
+<section class="wrap section" id="research" aria-labelledby="research-h">
+  <h2 id="research-h">Research</h2>
+  <div class="filters" role="group" aria-label="Filter papers">
+    <label class="search"><span class="sr-only">Search papers by title</span>
+      <input type="search" id="paper-search" placeholder="Search titles" autocomplete="off">
+    </label>
+    <div class="chips" id="chips">
+      <button type="button" class="chip" data-topic="all" aria-pressed="true">All</button>
+      {% assign used = "" | split: "," %}
+      {% for p in core %}{% for t in p.topics %}{% unless used contains t %}{% assign used = used | push: t %}{% endunless %}{% endfor %}{% endfor %}
+      {% for t in site.data.topics %}{% if used contains t[0] %}
+      <button type="button" class="chip" data-topic="{{ t[0] }}" aria-pressed="false">{{ t[1] }}</button>
+      {% endif %}{% endfor %}
+    </div>
+    <p class="muted" id="result-count" role="status" aria-live="polite">{{ core | size }} papers</p>
   </div>
-<hr>
-
-  <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./IWoR19_index.html">Can Refactoring be Self-Affirmed? An Exploratory Study on How Developers Document their Refactoring Activities in Commit Messages</a></h1>
-	  <p><strong><em>Published at the 3rd International Workshop on Refactoring (IWoR'2019) </em></strong><a href="./Preprint/IWoR19-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://ieeexplore.ieee.org/document/8844429"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a></p>
-      <p>In this empirical study, we examined refactoring activities to explore how developers document their refactoring activities during
-the software life-cycle in the history of 3,795 well-engineered, open-source projects.</p>
-      <p>More specifically, we investigated the following research questions:</p>
-      <p><strong>RQ1.</strong> What patterns do developers use to describe their
-refactoring activities?</p>
-      <p><strong>RQ2.</strong> What are the quality issues that drive developers to refactor?</p>
-      <p><strong>RQ3.</strong> What are the top-10 patterns developers use to
-describe quality issues in their commits?</p>
-      <p><strong>RQ4.</strong> Do Commits containing the label "Refactor" indicate
-more refactoring activity than those without the label?</p>
-    </div>
+  <div class="grid grid-2" id="paper-list">
+    {% for p in core %}{% include paper-card.html paper=p %}{% endfor %}
   </div>
-<hr>
+  <p class="empty" id="empty" hidden>No papers match. Try another topic or clear the search.</p>
+  <p class="muted">Looking for more? See our <a href="{{ '/index2.html' | relative_url }}">other research</a> on related topics.</p>
+</section>
 
-  <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./ESEM19_index.html">On the Impact of Refactoring on the Relationship between Quality Attributes and Design Metrics</a></h1>
-	  <p><strong><em>Published at the International Symposium on Empirical Software Engineering and Measurement (ESEM'2019) </em></strong><a href="./Preprint/ESEM19-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://ieeexplore.ieee.org/document/8870177"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a></p>
-      <p>Our empirical study focused on investigating whether the developer perception of quality
-improvement (as expected by developers) aligns with the
-real quality improvement (as assessed by quality metrics).</p>
-<p>In particular, we addressed the following research question:</p>
-<p><strong>RQ.</strong> Do the developer perception of quality improvement align
-with the quantitative assessment of code quality?</p>
-    </div>
-  </div><hr>
-
-  <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./JSS19_index.html">Toward the Automatic Classification of Self-Affirmed Refactoring</a></h1>
-	  <p><strong><em>Published at the Journal of Systems and Software (JSS'2021, vol. 171, article 110821) </em></strong><a href="./Preprint/JSS19-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://www.sciencedirect.com/science/article/pii/S016412122030217X"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a> <a href="https://www.youtube.com/watch?v=2wsnDOFm40Y"><i class="fa fa-file-video-o" style="font-size:24px;color:black"></i></a></p>
-      <p>Our study focused on automating the detection and classification of refactoring
-documentation in commit messages. We challenge our model using a total of 2867 commit messages extracted from well engineered open-source projects.</p>
-<p>In particular, we addressed the following research questions:</p>
-<p><strong>RQ1.</strong> Is it possible to accurately perform two-class and multiclass SAR classification using our machine learning technique?</p>
-<p><strong>RQ2.</strong> How effective is our machine learning approach in
-classifying SAR?</p>
-<p><strong>RQ3.</strong> How much training dataset is needed to effectively classify self-affirmed refactoring?</p>
-    </div>
-  </div><hr>
-  
-    <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./ICSR20_index.html">How Do Developers Refactor Code to Improve
-Code Reusability?</a></h1>
-	  <p><strong><em>Published at the International Conference on Software and Systems Reuse (ICSR'2020) </em></strong><a href="./Preprint/ICSR20_preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://www.springerprofessional.de/how-do-developers-refactor-code-to-improve-code-reusability/18643092"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a> <a href="https://www.youtube.com/watch?v=FjWiRO5EM9w"><i class="fa fa-file-video-o" style="font-size:24px;color:black"></i></a></p>
-      <p>Our study investigated how developers use refactoring when
-they state they are improving code reusability. To better understand
-how developers perceive reusability and apply it in real-world scenarios, we
-examine how these refactorings manifest in the code by examining their impact
-on code quality.</p>
-<p>In particular, we addressed the following research questions:</p>
-<p><strong>RQ1.</strong> Do developers refactor code differently for the purpose of improving reusability?</p>
-<p><strong>RQ2.</strong> What is the impact of reusability refactorings on structural metrics?</p>
-    </div>
-  </div><hr>
-  
-    <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./ESWA20_index.html">How We Refactor and How We Document it? On the Use of Supervised Machine Learning Algorithms to Classify Refactoring Documentation</a></h1>
-	  <p><strong><em>Published at Expert Systems with Applications journal (ESWA'2020) </em></strong><a href="./Preprint/ESWA20_preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://www.sciencedirect.com/science/article/pii/S095741742030912X"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a></p>
-      <p>In this paper, we performed a large-scale empirical study to explore the motivation driving refactorings, the documentation of refactoring activities, and the proportion of refactoring operations performed on production and test code.</p>
-<p>In particular, we addressed the following research questions:</p>
-<p><strong>RQ1.</strong> What is the purpose of the applied refactorings?</p>
-<p><strong>RQ2.</strong> Do software developers perform different types of refactoring operations
-on test code and production code between categories?</p>
-<p><strong>RQ3.</strong> What patterns do developers use to describe their refactoring activities?</p>
-<p><strong>RQ4.</strong> Do commits containing the label Refactor indicate more refactoring
-activity than those without the label?</p>
-    </div>
-  </div><hr>
-  
-        <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./KMDDIS_index.html">Mining and Managing Big Data Refactoring for Design Improvement: Are We There Yet?</a></h1>
-	  <p><strong><em>Published at Knowledge Management in the Development of Data-Intensive Systems (KMDDIS'2021), book chapter </em></strong><a href="./Preprint/KMDDIS19-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://www.taylorfrancis.com/chapters/edit/10.1201/9781003001188-9/mining-managing-big-data-refactoring-design-improvement-yet-eman-abdullah-alomar-mohamed-wiem-mkaouer-ali-ouni"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a> </p>
-	  <p>In this book chapter,
-we take a dive into how refactoring can be mined and preprocessed. We
-discuss all design concepts and structural metrics that can also be mined
-along with refactoring operations to understand their impact better. We
-further investigate the many practical challenges for such extraction.</p>
-    </div>
-  </div><hr>
-  
-      <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./ICSE21_index.html">Refactoring Practices in the Context of Modern Code Review:
-An Industrial Case Study at Xerox</a></h1>
-	  <p><strong><em>Published at International Conference on Software Engineering (ICSE'2021) </em></strong><a href="./Preprint/ICSE21-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://ieeexplore.ieee.org/document/9401999"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a> <a href="https://www.youtube.com/watch?v=8rNwswRR2Sg"><i class="fa fa-file-video-o" style="font-size:24px;color:black"></i></a></p>
-	  <p>The survey utilized in this study is available for download <a href="https://drive.google.com/file/d/14Ig9FREv3SK8C1bGixfCV68RTDxM8JY1/view?usp=sharing"  style="color:blue;">here.</a></p>
-    </div>
-  </div><hr>
-  
-     <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./JSEP21_index.html">Behind the Scenes: On the Relationship Between Developer Experience and Refactoring</a></h1>
-	  <p><strong><em>Published at Journal of Software: Evolution and Process  </em></strong><a href="./Preprint/JSEP21-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/smr.2395"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a>
-	  </p>
-      <p>In our study, we associate an experience score to each contributor in order to test various hypotheses related to whether developers with higher scores tend to 1) perform a higher number of refactoring operations 2) exhibit different motivations behind their refactoring, and 3) better document their refactoring activity.</p>
-<p>In particular, we addressed the following research questions:</p>
-<p><strong>RQ1.</strong> What is the distribution of experience among developers that perform refactorings?</p>
-<p><strong>RQ2.</strong> Do developers with more contribution refactor code more often?</p>
-<p><strong>RQ3.</strong> What triggers developers to refactor the code?</p>
-<p><strong>RQ4.</strong> Does developer's experience influence the quality of refactoring documentation?</p>
-<p>The dataset utilized in this study is available for download <a href="https://sites.google.com/g.rit.edu/refactoring/"  style="color:blue;">here.</a></p>
-    </div>
-  </div><hr>
-  
-       <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./ISSE21_index.html">Refactoring for Reuse: An Empirical Study</a></h1>
-	  <p><strong><em>Published at Innovations in Systems and Software Engineering  </em></strong><a href="./Preprint/ISSE21-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://link.springer.com/article/10.1007/s11334-021-00422-6"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a>
-	  </p>
-     <p>Our study investigated how developers use refactoring when
-they state they are improving code reusability. To better understand
-how developers perceive reusability and apply it in real-world scenarios, we
-examine how these refactorings manifest in the code by examining their impact
-on code quality.</p>
-<p>In particular, we addressed the following research questions:</p>
-<p><strong>RQ1.</strong> Do developers refactor code differently for the purpose of improving reusability?</p>
-<p><strong>RQ2.</strong> What is the impact of reusability refactorings on structural metrics?</p>
-<p><strong>RQ3.</strong> What triggers developers to refactor the code for the purpose of code reuse?</p>
-    </div>
-  </div><hr>
-  
-    <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./ASE20_index.html">On the Documentation of Refactoring Types</a></h1>
-	  <p><strong><em>Published at Automated Software Engineering Journal </em></strong><a href="./Preprint/ASEj21-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://link.springer.com/article/10.1007/s10515-021-00314-w"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a></p>
-      <p>Our study explored the ability of refactoring documentation,
-written in commit messages, to adequately predict the refactoring
-types, performed in code changes at the commit level. We challenge our model using a total of 5004 commit messages extracted from well engineered open-source projects.</p>
-<p>In particular, we addressed the following research questions:</p>
-<p><strong>RQ1.</strong> How effective is our supervised learning in predicting
-the type of refactoring?</p>
-<p><strong>RQ2.</strong> How do our model compare with keyword-based
-classification?</p>
-<p><strong>RQ3.</strong> What are the frequent terms utilized by developers when documenting refactoring types?</p>
-<p><strong>RQ4.</strong> How useful is our approach in alerting the inconsistency types between source code and  documentation?</p>
-    </div>
-  </div><hr>
-	
-	<div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="refactoring-review/index.html">Code Review Practices for Refactoring Changes: An Empirical Study on OpenStack</a></h1>
-	  <p><strong><em>Published at Mining Software Repositories Technical Track (MSR'2022) </em></strong><a href="./Preprint/MSR22-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://dl.acm.org/doi/pdf/10.1145/3524842.3527932"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a></p>
-      <p>Understanding the practice of refactoring code review is
-of paramount importance to the research community and industry. Although Modern Code Review (MCR) is widely adopted in open-source and industrial projects, the relationship between code review and refactoring practice remains largely unexplored. In this study, we performed a quantitative and qualitative study to investigate the challenges faced by developers when reviewing refactorings.</p>
- <p>We analyzed 11,010 code reviews in OpenStack, identified a taxonomy of 28 refactoring review criteria, and found that refactoring reviews take longer to resolve.</p>
- <p>The dataset utilized in this study is available for download <a href="refactoring-review/index.html"  style="color:blue;">here.</a></p>
-
-    </div>
-  </div><hr>
-	
-        <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./MSR22MC_index.html">An Exploratory Study on Refactoring Documentation in Issues Handling</a></h1>
-	  <p><strong><em>Published at International Conference on Mining Software Repositories Mining Challenge (MSR'2022) </em></strong><a href="./Preprint/MSR22-preprint2.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://dl.acm.org/doi/pdf/10.1145/3524842.3528525"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a></p>
-	  <p>In this study, we aim at exploring developer-reported
-refactoring changes in issues to better understand what developers
-consider to be problematic in their code and how they handle it.
-Our approach relies on text mining 45,477 refactoring-related issues
-and identifying refactoring patterns from a diverse corpus of 77
-Java projects by investigating issues associated with 15,833 refactoring operations and developers’ explicit refactoring intention. </p>
-<p>In particular, we addressed the following research questions:</p>
-<p><strong>RQ1.</strong> What textual patterns do developers use to describe
-their refactoring needs in issues?</p>
-<p><strong>RQ2.</strong> What are the quality attributes developers care
-about when documenting in issues?</p>
-<p>The dataset utilized in this study is available for download <a href="https://stevens0-my.sharepoint.com/:f:/g/personal/ealomar_stevens_edu/IgB4Y-MtTiZgTLlARcn8-rS6ATtbFG1WJMnvsqUMTHBBLuY?e=mtQeOG"  style="color:blue;">here.</a></p>
-    </div>
-  </div><hr>
-
- <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal">On the Use of Static Analysis to Engage Students with Software
-Quality Improvement: An Experience with PMD</h1>
-	  <p><strong><em>Published at International Conference on Software Engineering (ICSE'2023) </em></strong><a href="./Preprint/ICSE23-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://ieeexplore.ieee.org/document/10172545"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a></p>
-        <p>To increase the awareness of potential coding issues that violate
-coding standards, in this paper, we aim to reflect on our
-experience with teaching the use of static analysis for the purpose
-of evaluating its effectiveness in helping students with respect to
-improving software quality. This paper discusses the results of
-an experiment in the classroom, over a period of 3 academic
-semesters, involving 65 submissions that carried out code review
-activity of 690 rules using PMD</p>
-<p>In particular, we addressed the following research questions:</p>
-<p><strong>RQ1.</strong> What problems are typically perceived by students as true
-positives versus false positives?</p>
-<p><strong>RQ2.</strong> What category of problems typically takes longer to be
-fixed?</p>
-<p><strong>RQ3.</strong> What is the perceived usefulness of PMD?</p>
-	  <p>The dataset utilized in this study is available for download <a href="./Data/PMD.pdf"  style="color:blue;">here.</a></p>
-    </div>
-  </div><hr>
-
-
- <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./MSR24_index.html">How to Refactor this Code? An Exploratory Study on
-Developer-ChatGPT Refactoring Conversations</a></h1>
-	  <p><strong><em>Published at International Conference on Mining Software Repositories (MSR'2024) </em></strong><a href="./Preprint/MSR24-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://dl.acm.org/doi/abs/10.1145/3643991.3645081"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a></p>
-        <p>In this paper, our goal is to explore conversations between developers and ChatGPT related to refactoring
-to better understand how developers identify areas for improvement in code and how ChatGPT addresses developers’ needs.</p>
-<p>In particular, we addressed the following research questions:</p>
-<p><strong>RQ1.</strong> What textual patterns do developers
-use to describe their refactoring needs using
-ChatGPT?</p>
-<p><strong>RQ2.</strong> What quality attributes does ChatGPT
-consider when describing refactoring?</p>
-<p><strong>RQ3.</strong> How do developers typically initiate
-conversations with ChatGPT when seeking
-guidance on refactoring tasks?</p>
-	  <p>The dataset utilized in this study is available for download <a href="./MSR24_index.html"  style="color:blue;">here.</a></p>
-    </div>
-  </div><hr>
-	
-	
-<div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./IST24_index.html">Deciphering Refactoring Branch Dynamics in Modern
-Code Review: An Empirical Study on Qt</a></h1>
-	  <p><strong><em>Published at Information and Software Technology (IST'2024) </em></strong><a href="./Preprint/IST24-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://www.sciencedirect.com/science/article/abs/pii/S0950584924002015"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a></p>
-        <p>The main goal of our study is to understand the practice of refactoring in
-the context of Modern Code Review (MCR) to characterize the criteria that
-influence decision making when reviewing refactoring changes.</p>
-<p>In particular, we addressed the following research questions:</p>
-<p><strong>RQ1.</strong> How do refactoring reviews compare to non-refactoring reviews in
-terms of code review efforts?</p>
-<p><strong>RQ2.</strong> What textual patterns do developers use to describe their refactoring
-needs in the ‘Refactor’ branch?</p>
-<p><strong>RQ3.</strong> What quality attributes do developers consider when describing refactoring in the ‘Refactor’ branch?</p>
-<p><strong>RQ4.</strong> What topics do developers discuss when reviewing refactoring tasks?</p>
-	  <p>The dataset utilized in this study is available for download <a href="IST24_index.html"  style="color:blue;">here.</a></p>
-    </div>
-  </div><hr>
-
-<div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./IST25_index.html">An Empirical Study on the Impact of Code
-Duplication-aware Refactoring Practices on Quality
-Metrics</a></h1>
-	  <p><strong><em>Published at Information and Software Technology (IST'2025) </em></strong><a href="./Preprint/IST25-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://www.sciencedirect.com/science/article/pii/S0950584925000266"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a></p>
-        <p>The main goal of our study is to explore the alignment between developers’ perceptions of code duplicate removal (as anticipated by developers) and the actual
-improvement in software quality (as evaluated by quality metrics).</p>
-<p>In particular, we addressed the following research questions:</p>
-<p><strong>RQ1.</strong> What is the quantitative code quality assessment of code duplications that have been intentionally removed by developers?</p>
-<p><strong>RQ2.</strong> What are the refactoring operations associated with code duplicate
-removal?</p>
-	  <p>The dataset utilized in this study is available for download <a href="IST25_index.html"  style="color:blue;">here.</a></p>
-    </div>
-  </div><hr>
-
-
- <div class="w3-row w3-padding-64">
-    <div class="w3-twothird w3-container">
-      <h1 class="w3-text-teal"><a href="./GPT-refactoring/index.html">ChatGPT for Code Refactoring: Analyzing Topics, Interaction, and Effective Prompts</a></h1>
-	  <p><strong><em>Published at International Conference on Collaborative Advances in Software and Computing (CASCON'2025) </em></strong><a href="./Preprint/CASCON25-preprint.pdf"><i class="fa fa-file-pdf-o" style="font-size:24px;color:red"></i></a> <a href="https://doi.org/10.1109/CASCON66301.2025.00068"><i class="fa fa-graduation-cap" style="font-size:24px;color:blue"></i></a></p>
-        <p>In this paper, we text-mine 715 refactoring-related interactions from nearly 30,000 ChatGPT prompts and responses to examine how developers identify code improvements and how ChatGPT responds. We identify 25 core themes (such as Quality, Testing, and Design), analyze conversational traits like affirmation and apology patterns, and introduce a refactoring prompt template designed to elicit concise, accurate results.</p>
-<p>In particular, we addressed the following research questions:</p>
-<p><strong>RQ1.</strong> What conversation topics ChatGPT takes into consideration when generating responses to refactoring requests?</p>
-<p><strong>RQ2.</strong> In which scenarios does ChatGPT provide unsatisfactory responses during the refactoring conversations?</p>
-<p><strong>RQ3.</strong> What is the performance of the proposed prompt, compared to the dataset?</p>
-	  <p>The dataset utilized in this study is available for download <a href="./GPT-refactoring/index.html"  style="color:blue;">here.</a></p>
-    </div>
-  </div><hr>	
-
-</div>
-
-
-
-
-  
-<div class="container text-center">    
-  <h3></h3><br>
-  <div class="row">
-    <div class="col-sm-4">
-    
-    </div>
-    <div class="col-sm-4"> 
-          
-    </div>
-
+<section class="wrap section" id="news" aria-labelledby="news-h">
+  <h2 id="news-h">News</h2>
+  <div class="grid grid-3">
+    {% for n in site.data.news %}
+    <figure class="card news-card">
+      <img src="{{ n.image | relative_url }}" alt="{{ n.alt }}" loading="lazy" width="400" height="300">
+      <figcaption><strong>{{ n.title }}</strong><br>{{ n.text }}</figcaption>
+    </figure>
+    {% endfor %}
   </div>
-</div><br>
+</section>
 
-<footer class="container-fluid text-center">
-  <p></p>
-</footer>
-<!-- Google Analytics -->
-    <script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','../../www.google-analytics.com/analytics.js','ga');ga('create','UA-180076082-1','auto');ga('send','pageview');</script>
-</body>
+<section class="wrap section" id="data" aria-labelledby="data-h">
+  <h2 id="data-h">Data and replication packages</h2>
+  <p>Every paper has its own replication package: datasets, scripts, and supporting material. The <a href="https://github.com/{{ site.repository }}/blob/master/Data/README.md">data README</a> describes every file, its columns, which paper uses it, and known quirks.</p>
+  <ul class="link-list">
+    <li><a href="https://github.com/{{ site.repository }}/tree/master/Data">Browse the Data folder on GitHub</a></li>
+    <li><a href="https://github.com/{{ site.repository }}/blob/master/Data/README.md">Data README (file-by-file description)</a></li>
+    <li><a href="https://github.com/{{ site.repository }}">Repository (code, website source, and licenses)</a></li>
+  </ul>
+</section>
 
-</html>
+<section class="wrap section" id="cite" aria-labelledby="cite-h">
+  <h2 id="cite-h">How to cite</h2>
+  <p>Please cite the paper that matches the replication package you use. Each paper page has a BibTeX entry. To cite the collection as a whole, use GitHub's "Cite this repository" button, which reads our <a href="https://github.com/{{ site.repository }}/blob/master/CITATION.cff">CITATION.cff</a>.</p>
+</section>

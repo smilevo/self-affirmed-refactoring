@@ -1,0 +1,46 @@
+---
+title: "SATDBailiff - Mining and Tracking Self-Admitted Technical Debt"
+short: "SCP 2021"
+year: 2021
+category: "other"
+bibtype: "article"
+venue: "Science of Computer Programming"
+permalink: "/SCP20_index.html"
+topics: [debt]
+links:
+  preprint: "/Preprint/SCP21-preprint.pdf"
+  publisher: "https://www.sciencedirect.com/science/article/pii/S0167642321000861"
+data:
+  - label: "SATDBailiff dataset"
+    url: "/Data/satd_dataset.sql"
+  - label: "SATDBailiff Sample Validation"
+    url: "/Data/satd_sample.xlsx"
+  - label: "Maldonado Study Replication"
+    url: "/Data/Maldonado%20Study%20Replication.zip"
+  - label: "Large-Scale dataset"
+    url: "/Data/SCP_large-scale-dataset.zip"
+  - label: "External Validation"
+    url: "/Data/ExternalValidation.csv"
+more:
+  - label: "External Validation"
+    url: "/Validation.html"
+---
+<p>Self-Admitted Technical Debt (SATD) is a metaphorical concept to describe the self-documented addition of technical debt to a software project in the form of source-code comments.SATD can linger in projects and degrade source-code quality, but can also be more visible than unintentionally added or undocumented technical debt. Understanding the implications of adding SATD to a software project is important for developers to understand the quality trade-offs they are intentionally making. However, little has been done to establish a quality and large scale empirical history for SATD in software projects. SATDBailiff is a first attempt at an empirical aggregation tool for collecting SATD instances from Git repositories. The tool mines empirical histories of SATD comments by looking at all versions of source code, and identifying SATD using a previously published Natural Language Processing tool designed specifically for SATD detection.</p>
+	  <p><strong>What is SATDBailiff?</strong></p>
+<p>SATDBailiff is a Java tool designed to mine the empirical history of SATD instances from Java project Git repositories on a large scale. This is done with the goal of tracking the additions, removals, and changes to SATD instances that occur during the process of software development. SATDBailiff’s output can be used to better understand the prominence of SATD in software projects at different points over the course of those projects’ lifetimes, while also offering new ways to interpret and visualize those SATD instances. While SATDBailiff accomplishes its objective using a state-of-the-art classification model and a scalable output format, the tool was also designed with modularity in mind, to allow for the implementation of new classification models and output formats.
+</p>
+<p>
+<ul>
+<li><a href="https://github.com/smilevo/SATDBailiff">SATDBailiff code</a></i> 
+<li><a href="https://github.com/smilevo/SATDBailiff/blob/master/readme.md">SATDBailiff documentation</a></i>
+<li><a href="https://hub.docker.com/r/mihalbsh/satdbailiff">SATDBailiff docker image</a></i>
+</ul>
+</p>
+<div class="videos-container">
+                <h3 style="text-decoration: underline">How to run SATDBailiff through docker?</h3>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/T5H_uAqwipQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<div class="videos-container">
+                <h3 style="text-decoration: underline">How to run SATDBailiff without docker?</h3>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/DDzZOX1Vil4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
