@@ -1,0 +1,79 @@
+---
+title: "An Empirical Study on the Impact of Code Duplication-aware Refactoring Practices on Quality Metrics"
+short: "IST 2025"
+year: 2025
+category: "core"
+type: "article"
+bibtype: "article"
+venue: "Information and Software Technology"
+permalink: "/IST25_index.html"
+authors:
+  - "Eman Abdullah AlOmar"
+topics: [quality]
+links:
+  preprint: "/Preprint/IST25-preprint.pdf"
+  publisher: "https://www.sciencedirect.com/science/article/pii/S0950584925000266"
+data:
+  - label: "Script (Python)"
+    url: "/Data/Script.zip"
+  - label: "Refactoring Commits and Metric Values (SQLite)"
+    url: "https://stevens0-my.sharepoint.com/:u:/g/personal/ealomar_stevens_edu/EfyKMxpBLclDvFviHpjDvfYBxRaCZ6V5EBwPsNyd9N1cQA?e=IZHbu8"
+  - label: "Statistical Test (Python)"
+    url: "/Data/StatisticalTest.zip"
+more:
+  - label: "Example"
+    url: "/IST25_example.html"
+---
+<p><b>Background:</b> Code refactoring is widely recognized as an essential software engineering practice to improve the
+understandability and maintainability of source code. Several studies attempted to detect refactoring activities through mining software repositories, allowing one to collect, analyze and get actionable data-driven insights about refactoring practices within software projects. 
+<b>Aim:</b> We aim to identify, among the various quality models presented in the literature, the ones that align with the developer's vision of eliminating duplicates of code, when they explicitly mention that they refactor the code to improve them. 
+<b>Method:</b> We extract a large corpus of 2,164,797 refactoring commits that are applied and documented by developers during their daily changes from 128 open-source Java projects. In particular, we extract 12 structural metrics 
+from which we identify code duplicates removal commits with their corresponding refactoring operations, as perceived by software engineers. Thereafter, we empirically analyze the impact of these refactoring operations on a set of common state-of-the-art design quality metrics. 
+<b>Results:</b> The statistical analysis of the obtained results shows that
+(i) some state-of-the-art metrics are able to capture developer's intention of removing code duplication; and
+(ii) some metrics are being more emphasized than others.
+<b>Conclusions:</b> We confirm that various structural metrics can effectively represent code duplication, leading to different impacts on software quality. Some metrics contribute to improvements, while others may lead to degradation. Most of the mapped metrics associated with the main quality attributes successfully capture developers' intentions for removing code duplicates, as is evident from the commit messages. However, certain metrics do not fully capture these intentions.</p>
+<div class="container">
+  <div class="row">
+    <div class="col-sm-12">
+      <div class="panel panel-danger">
+        <div class="panel-heading">Commit message indicating the removal of code duplication.</div>
+        <div class="panel-body"><img src="/Images/CommitMessage.png" class="img-responsive" style="width:95%" alt="Commit message indicating the removal of code duplication."></div>
+        <div class="panel-footer"></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row">
+    <div class="col-sm-12">
+      <div class="panel panel-danger">
+        <div class="panel-heading">Code snippet depicting the first instance of code duplication before refactoring.</div>
+        <div class="panel-body"><img src="/Images/DuplicateMethod1.png" class="img-responsive" style="width:95%" alt="Code snippet depicting the first instance of code duplication before refactoring."></div>
+        <div class="panel-footer"></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row">
+    <div class="col-sm-12">
+      <div class="panel panel-danger">
+        <div class="panel-heading">Code snippet depicting the second instance of code duplication before refactoring.</div>
+        <div class="panel-body"><img src="/Images/DuplicateMethod2.png" class="img-responsive" style="width:95%" alt="Code snippet depicting the second instance of code duplication before refactoring."></div>
+        <div class="panel-footer"></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row">
+    <div class="col-sm-12">
+      <div class="panel panel-danger">
+        <div class="panel-heading">Code snippet depicting the removal of the duplicated code through the `Extract Method' refactoring.</div>
+        <div class="panel-body"><img src="/Images/ExtractedMethod.png" class="img-responsive" style="width:95%" alt="Code snippet depicting the removal of the duplicated code through the `Extract Method&#x27; refactoring."></div>
+        <div class="panel-footer"></div>
+      </div>
+    </div>
+  </div>
+</div>

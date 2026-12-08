@@ -1,0 +1,51 @@
+---
+title: "Can Refactoring be Self-Affirmed? An Exploratory Study on How Developers Document their Refactoring Activities in Commit Messages"
+short: "IWoR 2019"
+year: 2019
+category: "core"
+type: "conference-paper"
+bibtype: "inproceedings"
+venue: "3rd International Workshop on Refactoring (IWoR)"
+permalink: "/IWoR19_index.html"
+authors:
+  - "Eman Abdullah AlOmar"
+  - "Mohamed Wiem Mkaouer"
+  - "Ali Ouni"
+topics: [commit-messages]
+links:
+  preprint: "/Preprint/IWoR19-preprint.pdf"
+  publisher: "https://ieeexplore.ieee.org/document/8844429"
+data:
+  - label: "Commits Containing Internal Quality Attributes"
+    url: "/Data/commit_InternalQA_update.csv"
+  - label: "Commits Containing External Quality Attributes"
+    url: "/Data/commit_ExternalQA_update.csv"
+  - label: "Commits Containing Code Smells"
+    url: "/Data/commit_CodeSmell_update.csv"
+  - label: "Commits Labeled \"Refactor\""
+    url: "/Data/commit_with_refactor_keyword_update.csv"
+  - label: "Commits Unlabeled \"Refactor\""
+    url: "/Data/commit_without_keyword_refactor_update.csv"
+more:
+  - label: "Experiment"
+    url: "/IWoR19_Experiment.html"
+---
+<p>In this empirical study, we examined refactoring activities to explore how developers document their refactoring activities during
+the software life-cycle. Then we extract the rationale behind the applied refactorings, e.g.,
+fixing code smells or improving specific quality attributes. Our approach relies on text mining refactoring-related change
+messages and identifying refactoring patterns by only considering
+refactoring commits.</p>
+      <p>More specifically, the research questions that we investigated are:</p>
+      <p><strong>RQ1. What patterns do developers use to describe their
+refactoring activities?</strong></p>
+      <p>Since there is no consensus on how to formally document the act of refactoring code, we mine in this research questions, patterns, using which developers have described their refactoring activities. The outcome of this research question enumerates the most popular text patterns used in the analyzed commit messages.</p>
+      <p><strong>RQ2. What are the quality issues that drive developers to refactor?</strong></p>
+      <p>In this research question, we investigate whether developers explicitly mention the purpose of their refactoring activity, e.g.,
+improving structural metrics of fixing code smells.</p>
+      <p><strong>RQ3. What are the top-10 patterns developers use to
+describe quality issues in their commits?</strong></p>
+      <p>we link between patterns extracted from the first research question and the quality issues found in the second question. We explore how developers express combining them
+to express their refactoring activity.</p>
+      <p><strong>RQ4. Do Commits containing the label "Refactor" indicate
+more refactoring activity than those without the label?</strong></p>
+      <p>We quantify the commit messages with the label "refactor" and without to compare between them.</p>

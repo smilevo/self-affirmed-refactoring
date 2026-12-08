@@ -1,0 +1,17 @@
+{% assign p = include.paper %}
+{% assign topics_str = p.topics | join: " " %}
+<article class="card paper-card" data-topics="{{ topics_str }}" data-year="{{ p.year }}" data-title="{{ p.title | downcase | escape }}">
+  <div class="card-meta">
+    <span class="badge">{{ p.short | default: p.year }}</span>
+    {% for t in p.topics %}<span class="tag">{{ site.data.topics[t] | default: t }}</span>{% endfor %}
+  </div>
+  <h3 class="card-title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+  {% if p.authors %}<p class="authors">{{ p.authors | join: ", " }}</p>{% endif %}
+  {% if p.venue %}<p class="venue">{{ p.venue }}, {{ p.year }}</p>{% endif %}
+  <p class="card-links">
+    {% if p.links.preprint %}<a class="btn btn-small" href="{{ p.links.preprint | relative_url }}">Preprint<span class="sr-only"> of {{ p.title }}</span></a>{% endif %}
+    {% if p.links.publisher %}<a class="btn btn-small" href="{{ p.links.publisher }}">Publisher<span class="sr-only"> page of {{ p.title }}</span></a>{% endif %}
+    {% assign ndata = p.data | size %}
+    {% if ndata > 0 %}<a class="btn btn-small btn-ghost" href="{{ p.url | relative_url }}#data">Data and artifacts<span class="sr-only"> for {{ p.title }}</span></a>{% endif %}
+  </p>
+</article>

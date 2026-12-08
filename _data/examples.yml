@@ -1,0 +1,12 @@
+- text: "Refactored to make sendRequest readable"
+  label: Self-affirmed refactoring
+  sar: true
+- text: "Clean up CompilerTestCase."
+  label: Self-affirmed refactoring
+  sar: true
+- text: "Refactor: RecoverHoles extract a function that recovers one image"
+  label: Self-affirmed refactoring
+  sar: true
+- text: "Fail fast when plugin is used with an unsupported version of Gradle"
+  label: Not self-affirmed
+  sar: false
