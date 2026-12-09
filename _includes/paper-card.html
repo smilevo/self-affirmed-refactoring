@@ -13,7 +13,7 @@
     {% if p.links.publisher %}<a class="btn btn-small" href="{{ p.links.publisher }}">Publisher<span class="sr-only"> page of {{ p.title }}</span></a>{% endif %}
     {% assign ndata = p.data | size %}
     {% if ndata > 0 %}<a class="btn btn-small btn-ghost" href="{{ p.url | relative_url }}#data">Data and artifacts<span class="sr-only"> for {{ p.title }}</span></a>{% endif %}
-    <button class="btn btn-small btn-ghost" type="button" data-cite="{{ p.slug | default: p.title | slugify | truncate: 24, '' }}{{ p.year }}">Cite<span class="sr-only"> {{ p.title }}</span></button>
+    <button class="btn btn-small btn-ghost" type="button" data-cite="{{ p.slug | downcase }}">Cite<span class="sr-only"> {{ p.title }}</span></button>
   </p>
   <template class="bib-src">{% include bibtex.html paper=p %}</template>
 </article>
