@@ -18,12 +18,12 @@ Row counts exclude the header. File sizes are approximate.
 | IWoR 2019 | [Commit message sets](#iwor-2019--commit-message-sets) |
 | ESEM 2019 | [Before/after commits, quality-attribute commits, metrics](#esem-2019--refactoring-and-design-metrics) |
 | JSS 2021 | [SAR and quality-issue classification](#jss-2021--sar-classification) |
-| ICSR 2020 / ISSE 2021 | [Reusability refactorings](#icsr-2020--isse-2021--reusability-refactorings) |
-| ESWA 2020 | [Manual classification, projects, JUnit refactorings](#eswa-2020--classification-of-refactoring-documentation) |
-| ASE Journal 2021 | [Refactoring-type prediction](#ase-journal-2021--refactoring-types) |
-| SCP 2020 | [SATD datasets](#scp-2020--self-admitted-technical-debt) |
+| ICSR 2020 / ISSE 2022 | [Reusability refactorings](#icsr-2020--isse-2022--reusability-refactorings) |
+| ESWA 2021 | [Manual classification, projects, JUnit refactorings](#eswa-2021--classification-of-refactoring-documentation) |
+| ASE Journal 2022 | [Refactoring-type prediction](#ase-journal-2022--refactoring-types) |
+| SCP 2022 | [SATD datasets](#scp-2022--self-admitted-technical-debt) |
 | CHI 2021 | [Accessibility reviews](#chi-2021--accessibility-reviews) |
-| MSR 2022 / IST 2024 / IST 2025 | [Code review studies](#code-review-studies-msr-2022-ist-2024-ist-2025) |
+| MSR 2022 / IST 2025 (Qt) / IST 2025 | [Code review studies](#code-review-studies-msr-2022-and-both-ist-papers) |
 | ICSE 2023 | [PMD classroom study](#icse-2023--pmd-in-the-classroom) |
 | (various) | [Top-level CSV files](#top-level-csv-files), [Examples and figures](#examples-and-figures) |
 | (various) | [Notes on duplicates and data quirks](#notes-on-duplicates-and-data-quirks) |
@@ -110,7 +110,7 @@ Page: [`JSS19_index.html`](../JSS19_index.html).
 The two labeled files add up to 2,867 messages, which matches the number of
 commit messages reported in the paper.
 
-## ICSR 2020 / ISSE 2021 — reusability refactorings
+## ICSR 2020 / ISSE 2022 — reusability refactorings
 
 Pages: [`ICSR20_index.html`](../ICSR20_index.html),
 [`ISSE21_index.html`](../ISSE21_index.html).
@@ -121,7 +121,7 @@ Pages: [`ICSR20_index.html`](../ICSR20_index.html),
 | `MetricValues_Reusability.zip` (about 12 MB) | `AllDataBefore.csv` and `AllDataAfter.csv`: structural metric values (for example `AvgCyclomatic`, `CountClassCoupled`) per file before and after the refactoring commits. Metric names appear to follow the Understand tool's naming |
 | `MetricGeneration_Reusability.zip` | Scripts to compute and align the metrics: `CommitAnalysisBenchmark.sh`, `equalize_before_and_after_csv_files.py`, `run.py` |
 
-## ESWA 2020 — classification of refactoring documentation
+## ESWA 2021 — classification of refactoring documentation
 
 Pages: [`ESWA20_index.html`](../ESWA20_index.html),
 [`ESWA20_dataset.html`](../ESWA20_dataset.html) and the related ESWA20 pages.
@@ -134,7 +134,7 @@ Pages: [`ESWA20_index.html`](../ESWA20_index.html),
 | `JUnitTestFile.csv` | 28,705 | Columns `Name`, `CommitId`, `FileName`, `RefactoringType`: refactorings applied to JUnit test files (most common: Rename Method, Rename Variable, Extract Method) |
 | `defaultNLPstopwords.txt` | n/a | Stop-word list used for text processing |
 
-## ASE Journal 2021 — refactoring types
+## ASE Journal 2022 — refactoring types
 
 Page: [`ASE20_index.html`](../ASE20_index.html).
 
@@ -144,7 +144,7 @@ Page: [`ASE20_index.html`](../ASE20_index.html).
 | `Refactoring_Types_WebService.xlsx` | 7 | Output of the refactoring-type prediction web service |
 | `Inconsistency Types.zip` | 3 files | `Case1.xlsx` to `Case3.xlsx`: cases of inconsistency between commit message and code change |
 
-## SCP 2020 — self-admitted technical debt
+## SCP 2022 — self-admitted technical debt
 
 Page: [`SCP20_index.html`](../SCP20_index.html).
 
@@ -167,20 +167,20 @@ Page: [`CHI21_index.html`](../CHI21_index.html).
 | `CHI_webservice.py` | Python code for calling the web service |
 | `CHI_Preview_Video.mp4` (about 7 MB) | Preview video |
 
-## Code review studies (MSR 2022, IST 2024, IST 2025)
+## Code review studies (MSR 2022 and both IST papers)
 
 Pages: [`refactoring-review/`](../refactoring-review/) (MSR 2022, OpenStack),
-[`IST24_dataset.html`](../IST24_dataset.html) (IST 2024, Qt),
+[`IST24_dataset.html`](../IST24_dataset.html) (IST 2025 (Qt), Qt),
 [`IST25_index.html`](../IST25_index.html) (IST 2025, duplication-aware
 refactoring).
 
 | File | Used by | Description |
 |---|---|---|
-| `RQ1.xlsx` | IST 2024 | Sheet `Metrics Definition` (code review metrics, for example number of reviewers, review comments, inline comments) and sheet `Statistical Difference` (comparison results). The MSR 2022 package has its own, different `RQ1.xlsx` in `refactoring-review/Data/` |
-| `RQ2_RQ3.xlsx` | IST 2024 | Word counts of terms in commit documentation, for the refactor branch versus the keyword "refactor" in non-refactor branches |
-| `RQ4.xlsx` | IST 2024 | List of 1,000 Qt code review URLs (`codereview.qt-project.org`) |
+| `RQ1.xlsx` | IST 2025 (Qt) | Sheet `Metrics Definition` (code review metrics, for example number of reviewers, review comments, inline comments) and sheet `Statistical Difference` (comparison results). The MSR 2022 package has its own, different `RQ1.xlsx` in `refactoring-review/Data/` |
+| `RQ2_RQ3.xlsx` | IST 2025 (Qt) | Word counts of terms in commit documentation, for the refactor branch versus the keyword "refactor" in non-refactor branches |
+| `RQ4.xlsx` | IST 2025 (Qt) | List of 1,000 Qt code review URLs (`codereview.qt-project.org`) |
 | `refactoring-review/Data/RQ2.csv` | MSR 2022 | Columns `index`, `id`, `url`, `Category`: 1,000 OpenStack reviews with their qualitative category labels |
-| `Script.zip` | MSR 2022, IST 2024, IST 2025 | (identical copy in `refactoring-review/Data/`) Python scripts and notebooks for mining repositories and code reviews (`code_review_miner.py`, `repository_miner.py`, analysis notebooks, `README.txt` with run instructions) |
+| `Script.zip` | MSR 2022, IST 2025 (Qt), IST 2025 | (identical copy in `refactoring-review/Data/`) Python scripts and notebooks for mining repositories and code reviews (`code_review_miner.py`, `repository_miner.py`, analysis notebooks, `README.txt` with run instructions) |
 | `StatisticalTest.zip` | IST 2025 | `StatisticalTest.csv` and Wilcoxon test material |
 | `refactoring-review/Data/` | MSR 2022 | Also holds `Survey.pdf`, `Transcript.pdf`, the taxonomy PDFs, and figures |
 
@@ -215,7 +215,7 @@ no claim beyond that.
 
 ## Examples and figures
 
-- `Data/1.html` to `Data/8.html`: example pages for the ISSE 2021 reusability
+- `Data/1.html` to `Data/8.html`: example pages for the ISSE 2022 reusability
   categories (design patterns, duplicate code removal, API management,
   feature updates, bug fix, extract reusable component, test code management,
   visibility changes), linked from `ISSE21_Example.html`.
@@ -227,7 +227,7 @@ no claim beyond that.
   (author date) in its development history. Sheet 1 gives the difference in
   days to 2019-12-31; sheet 2 checks whether the date falls within
   2016-01-01 to 2019-12-31 (597 projects inside, 203 outside). The 800 project
-  names match `projectctt.csv`, the ESWA 2020 project list, so ESWA 2020 is the
+  names match `projectctt.csv`, the ESWA 2021 project list, so ESWA 2021 is the
   likely associated paper, though the workbook is not linked from its page.
 
 ## Notes on duplicates and data quirks
