@@ -194,6 +194,33 @@ references:
     collection-title: "International Conference on Mobile Software Engineering and Systems (MOBILESoft)"
     doi: "10.1109/MOBILESoft52590.2021.00010"
     url: "https://doi.org/10.1109/MOBILESoft52590.2021.00010"
+  - type: conference-paper
+    title: "AntiCopyPaster: Extracting Code Duplicates As Soon As They Are Introduced in the IDE"
+    authors:
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Ivanov"
+        given-names: "Anton"
+      - family-names: "Kurbatova"
+        given-names: "Zarina"
+      - family-names: "Golubev"
+        given-names: "Yaroslav"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+      - family-names: "Ouni"
+        given-names: "Ali"
+      - family-names: "Bryksin"
+        given-names: "Timofey"
+      - family-names: "Nguyen"
+        given-names: "Le"
+      - family-names: "Kini"
+        given-names: "Amit"
+      - family-names: "Thakur"
+        given-names: "Aditya"
+    year: 2022
+    collection-title: "IEEE/ACM International Conference on Automated Software Engineering (ASE)"
+    doi: "10.1145/3551349.3559537"
+    url: "https://doi.org/10.1145/3551349.3559537"
   - type: article
     title: "On the Documentation of Refactoring Types"
     authors:
@@ -332,6 +359,33 @@ references:
     collection-title: "International Conference on Software Engineering (ICSE)"
     url: "https://ieeexplore.ieee.org/document/10172545"
   - type: article
+    title: "Just-in-Time Code Duplicates Extraction"
+    authors:
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Ivanov"
+        given-names: "Anton"
+      - family-names: "Kurbatova"
+        given-names: "Zarina"
+      - family-names: "Golubev"
+        given-names: "Yaroslav"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+      - family-names: "Ouni"
+        given-names: "Ali"
+      - family-names: "Bryksin"
+        given-names: "Timofey"
+      - family-names: "Nguyen"
+        given-names: "Le"
+      - family-names: "Kini"
+        given-names: "Amit"
+      - family-names: "Thakur"
+        given-names: "Aditya"
+    year: 2023
+    journal: "Information and Software Technology"
+    doi: "10.1016/j.infsof.2023.107169"
+    url: "https://doi.org/10.1016/j.infsof.2023.107169"
+  - type: article
     title: "On the Impact of Single and Co-occurrent Refactorings on Quality Attributes in Android Applications"
     authors:
       - family-names: "Ouni"
@@ -367,6 +421,25 @@ references:
     journal: "Expert Systems with Applications"
     doi: "10.1016/j.eswa.2024.123602"
     url: "https://doi.org/10.1016/j.eswa.2024.123602"
+  - type: conference-paper
+    title: "AntiCopyPaster 2.0: Whitebox Just-in-Time Code Duplicates Extraction"
+    authors:
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Knobloch"
+        given-names: "Benjamin"
+      - family-names: "Kain"
+        given-names: "Thomas"
+      - family-names: "Kalish"
+        given-names: "Christopher"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+      - family-names: "Ouni"
+        given-names: "Ali"
+    year: 2024
+    collection-title: "International Conference on Software Engineering (ICSE), Companion Proceedings"
+    doi: "10.1145/3639478.3640035"
+    url: "https://doi.org/10.1145/3639478.3640035"
   - type: article
     title: "Behind the Scenes: On the Relationship Between Developer Experience and Refactoring"
     authors:
@@ -401,6 +474,17 @@ references:
     collection-title: "Mining Software Repositories (MSR)"
     doi: "10.1145/3643991.3645081"
     url: "https://dl.acm.org/doi/abs/10.1145/3643991.3645081"
+  - type: conference-paper
+    title: "AntiCopyPaster: An Open-Source Ecosystem for Just-in-Time Code Duplicates Extraction"
+    authors:
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+    year: 2024
+    collection-title: "ACM Technical Symposium on Computer Science Education (SIGCSE)"
+    doi: "10.1145/3626253.3635436"
+    url: "https://doi.org/10.1145/3626253.3635436"
   - type: article
     title: "Behind the Intent of Extract Method Refactoring: A Systematic Literature Review"
     authors:
@@ -493,6 +577,17 @@ references:
     year: 2025
     journal: "Information and Software Technology"
     url: "https://www.sciencedirect.com/science/article/abs/pii/S0950584924002015"
+  - type: article
+    title: "Can LLMs Identify and Refactor Code Clones? An Empirical Study"
+    authors:
+      - family-names: "Qian"
+        given-names: "Xing"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+    year: 2025
+    journal: "Journal of Systems and Software"
+    doi: "10.1016/j.jss.2025.112717"
+    url: "https://doi.org/10.1016/j.jss.2025.112717"
   - type: conference-paper
     title: "A Preliminary Study on How AI Coding Agents Describe Refactoring Activities"
     authors:
@@ -526,6 +621,19 @@ references:
     doi: "10.1016/j.engappai.2026.114865"
     url: "https://doi.org/10.1016/j.engappai.2026.114865"
   - type: article
+    title: "Beyond Prompting: An LLM-Driven Workflow for Code Clone Refactoring"
+    authors:
+      - family-names: "Qian"
+        given-names: "Xing"
+      - family-names: "Ramirez"
+        given-names: "Amy Arias"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+    year: 2026
+    journal: "Information and Software Technology"
+    doi: "10.1016/j.infsof.2026.108373"
+    url: "https://doi.org/10.1016/j.infsof.2026.108373"
+  - type: article
     title: "Software Refactoring Research with Large Language Models: A Systematic Literature Review"
     authors:
       - family-names: "Martinez"
@@ -540,3 +648,26 @@ references:
     journal: "Journal of Systems and Software"
     doi: "10.1016/j.jss.2025.112762"
     url: "https://doi.org/10.1016/j.jss.2025.112762"
+  - type: article
+    title: "AntiCopyPaster 3.0: Just-in-Time Clone Refactoring"
+    authors:
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Ashkenas"
+        given-names: "Jacob"
+      - family-names: "Feliciano"
+        given-names: "Robert"
+      - family-names: "Angelakos"
+        given-names: "Matthew"
+      - family-names: "Haralamppopoulos"
+        given-names: "Dimitrios"
+      - family-names: "Qian"
+        given-names: "Xing"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+      - family-names: "Ouni"
+        given-names: "Ali"
+    year: 2026
+    journal: "ACM Transactions on Software Engineering and Methodology"
+    doi: "10.1145/3749100"
+    url: "https://doi.org/10.1145/3749100"

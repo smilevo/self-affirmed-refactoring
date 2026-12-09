@@ -34,6 +34,7 @@ externally (Google Drive, SharePoint, or Google Sites); each paper's page links 
 | [Toward the Automatic Classification of Self-Affirmed Refactoring](https://www.sciencedirect.com/science/article/pii/S016412122030217X) | JSS 2021 | [JSS19_index.html](JSS19_index.html) | [PDF](Preprint/JSS19-preprint.pdf) |
 | [Mining and Managing Big Data Refactoring for Design Improvement: Are We There Yet?](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003001188-9/mining-managing-big-data-refactoring-design-improvement-yet-eman-abdullah-alomar-mohamed-wiem-mkaouer-ali-ouni) | KMDDIS 2021 | [KMDDIS_index.html](KMDDIS_index.html) | [PDF](Preprint/KMDDIS19-preprint.pdf) |
 | [An Empirical Study on the Impact of Refactoring on Quality Metrics in Android Applications](https://doi.org/10.1109/MOBILESoft52590.2021.00010) | MOBILESoft 2021 | [MOBILESoft21_index.html](MOBILESoft21_index.html) | n/a |
+| [AntiCopyPaster: Extracting Code Duplicates As Soon As They Are Introduced in the IDE](https://doi.org/10.1145/3551349.3559537) | ASE 2022 | [ASE22_index.html](ASE22_index.html) | n/a |
 | [On the Documentation of Refactoring Types](https://link.springer.com/article/10.1007/s10515-021-00314-w) | ASE Journal 2022 | [ASE20_index.html](ASE20_index.html) | [PDF](Preprint/ASEj21-preprint.pdf) |
 | [How Do I Refactor This? An Empirical Study on Refactoring Trends and Topics in Stack Overflow](https://doi.org/10.1007/s10664-021-10045-x) | EMSE 2022 | [EMSE22_index.html](EMSE22_index.html) | n/a |
 | [On the Use of Textual Feature Extraction Techniques to Support the Automated Detection of Refactoring Documentation](https://doi.org/10.1007/s11334-021-00388-5) | ISSE 2022 | [ISSE22TFE_index.html](ISSE22TFE_index.html) | n/a |
@@ -42,19 +43,25 @@ externally (Google Drive, SharePoint, or Google Sites); each paper's page links 
 | [Refactoring Debt: Myth or Reality? An Exploratory Study on the Relationship Between Technical Debt and Refactoring](https://doi.org/10.1145/3524842.3528527) | MSR 2022 (Mining Challenge) | [MSR22RD_index.html](MSR22RD_index.html) | n/a |
 | [An Exploratory Study on Refactoring Documentation in Issues Handling](https://dl.acm.org/doi/pdf/10.1145/3524842.3528525) | MSR 2022 Mining Challenge | [MSR22MC_index.html](MSR22MC_index.html) | [PDF](Preprint/MSR22-preprint2.pdf) |
 | [On the Use of Static Analysis to Engage Students with Software Quality Improvement: An Experience with PMD](https://ieeexplore.ieee.org/document/10172545) | ICSE 2023 | [ICSE23_index.html](ICSE23_index.html) | [PDF](Preprint/ICSE23-preprint.pdf) |
+| [Just-in-Time Code Duplicates Extraction](https://doi.org/10.1016/j.infsof.2023.107169) | IST 2023 | [IST23_index.html](IST23_index.html) | n/a |
 | [On the Impact of Single and Co-occurrent Refactorings on Quality Attributes in Android Applications](https://doi.org/10.1016/j.jss.2023.111817) | JSS 2023 | [JSS23_index.html](JSS23_index.html) | n/a |
 | [Exploring ChatGPT's Code Refactoring Capabilities: An Empirical Study](https://doi.org/10.1016/j.eswa.2024.123602) | ESWA 2024 | [ESWA24_index.html](ESWA24_index.html) | n/a |
+| [AntiCopyPaster 2.0: Whitebox Just-in-Time Code Duplicates Extraction](https://doi.org/10.1145/3639478.3640035) | ICSE 2024 (Companion) | [ICSE24ACP_index.html](ICSE24ACP_index.html) | n/a |
 | [Behind the Scenes: On the Relationship Between Developer Experience and Refactoring](https://onlinelibrary.wiley.com/doi/abs/10.1002/smr.2395) | JSEP 2024 | [JSEP21_index.html](JSEP21_index.html) | [PDF](Preprint/JSEP21-preprint.pdf) |
 | [How to Refactor this Code? An Exploratory Study on Developer-ChatGPT Refactoring Conversations](https://dl.acm.org/doi/abs/10.1145/3643991.3645081) | MSR 2024 | [MSR24_index.html](MSR24_index.html) | [PDF](Preprint/MSR24-preprint.pdf) |
+| [AntiCopyPaster: An Open-Source Ecosystem for Just-in-Time Code Duplicates Extraction](https://doi.org/10.1145/3626253.3635436) | SIGCSE 2024 (Demo) | [SIGCSE24ACP_index.html](SIGCSE24ACP_index.html) | n/a |
 | [Behind the Intent of Extract Method Refactoring: A Systematic Literature Review](https://doi.org/10.1109/TSE.2023.3345800) | TSE 2024 | [TSE24_index.html](TSE24_index.html) | n/a |
 | [ChatGPT for Code Refactoring: Analyzing Topics, Interaction, and Effective Prompts](https://doi.org/10.1109/CASCON66301.2025.00068) | CASCON 2025 | [CASCON25_index.html](CASCON25_index.html) | [PDF](Preprint/CASCON25-preprint.pdf) |
 | [Evaluating the Effectiveness of ChatGPT in Improving Code Quality](https://doi.org/10.1109/ICMI65310.2025.11139842) | ICMI 2025 | [ICMI25Q_index.html](ICMI25Q_index.html) | n/a |
 | [On the Classification of Refactoring Code Reviews](https://doi.org/10.1109/ICMI65310.2025.11141041) | ICMI 2025 | [ICMI25RCR_index.html](ICMI25RCR_index.html) | n/a |
 | [An Empirical Study on the Impact of Code Duplication-aware Refactoring Practices on Quality Metrics](https://www.sciencedirect.com/science/article/pii/S0950584925000266) | IST 2025 | [IST25_index.html](IST25_index.html) | [PDF](Preprint/IST25-preprint.pdf) |
 | [Deciphering Refactoring Branch Dynamics in Modern Code Review: An Empirical Study on Qt](https://www.sciencedirect.com/science/article/abs/pii/S0950584924002015) | IST 2025 (Qt) | [IST24_index.html](IST24_index.html) | [PDF](Preprint/IST24-preprint.pdf) |
+| [Can LLMs Identify and Refactor Code Clones? An Empirical Study](https://doi.org/10.1016/j.jss.2025.112717) | JSS 2025 | [JSS25CL_index.html](JSS25CL_index.html) | n/a |
 | [A Preliminary Study on How AI Coding Agents Describe Refactoring Activities](https://doi.org/10.1109/COMPSAC69091.2026.00078) | COMPSAC 2026 | [COMPSAC26_index.html](COMPSAC26_index.html) | n/a |
 | [Empirical Insights into Chat Generative Pre-trained Transformer-Assisted Code Refactoring and Developer Dynamics](https://doi.org/10.1016/j.engappai.2026.114865) | EAAI 2026 | [EAAI26_index.html](EAAI26_index.html) | n/a |
+| [Beyond Prompting: An LLM-Driven Workflow for Code Clone Refactoring](https://doi.org/10.1016/j.infsof.2026.108373) | IST 2026 | [IST26CL_index.html](IST26CL_index.html) | n/a |
 | [Software Refactoring Research with Large Language Models: A Systematic Literature Review](https://doi.org/10.1016/j.jss.2025.112762) | JSS 2026 | [JSS26_index.html](JSS26_index.html) | n/a |
+| [AntiCopyPaster 3.0: Just-in-Time Clone Refactoring](https://doi.org/10.1145/3749100) | TOSEM 2026 | [TOSEM26_index.html](TOSEM26_index.html) | n/a |
 <!-- papers:end -->
 
 ### Adding a paper
