@@ -63,6 +63,55 @@ references:
     year: 2020
     collection-title: "International Conference on Software and Systems Reuse (ICSR)"
     url: "https://www.springerprofessional.de/how-do-developers-refactor-code-to-improve-code-reusability/18643092"
+  - type: conference-paper
+    title: "An Empirical Study on Code Smells Co-occurrences in Android Applications"
+    authors:
+      - family-names: "Hamdi"
+        given-names: "Oumayma"
+      - family-names: "Ouni"
+        given-names: "Ali"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+    year: 2021
+    collection-title: "IEEE/ACM International Conference on Automated Software Engineering Workshops (ASEW)"
+    doi: "10.1109/ASEW52652.2021.00018"
+    url: "https://doi.org/10.1109/ASEW52652.2021.00018"
+  - type: article
+    title: "Comparing Commit Messages and Source Code Metrics for the Prediction Refactoring Activities"
+    authors:
+      - family-names: "Sagar"
+        given-names: "Priyadarshni Suresh"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+      - family-names: "Ouni"
+        given-names: "Ali"
+      - family-names: "Newman"
+        given-names: "Christian D."
+    year: 2021
+    journal: "Algorithms"
+    doi: "10.3390/a14100289"
+    url: "https://doi.org/10.3390/a14100289"
+  - type: conference-paper
+    title: "One Thousand and One Stories: A Large-Scale Survey of Software Refactoring"
+    authors:
+      - family-names: "Golubev"
+        given-names: "Yaroslav"
+      - family-names: "Kurbatova"
+        given-names: "Zarina"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Bryksin"
+        given-names: "Timofey"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+    year: 2021
+    collection-title: "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)"
+    doi: "10.1145/3468264.3473924"
+    url: "https://doi.org/10.1145/3468264.3473924"
   - type: article
     title: "How We Refactor and How We Document it? On the Use of Supervised Machine Learning Algorithms to Classify Refactoring Documentation"
     authors:
@@ -128,6 +177,23 @@ references:
     end: 140
     doi: "10.1201/9781003001188-9"
     url: "https://www.taylorfrancis.com/chapters/edit/10.1201/9781003001188-9/mining-managing-big-data-refactoring-design-improvement-yet-eman-abdullah-alomar-mohamed-wiem-mkaouer-ali-ouni"
+  - type: conference-paper
+    title: "An Empirical Study on the Impact of Refactoring on Quality Metrics in Android Applications"
+    authors:
+      - family-names: "Hamdi"
+        given-names: "Oumayma"
+      - family-names: "Ouni"
+        given-names: "Ali"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Ó Cinnéide"
+        given-names: "Mel"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+    year: 2021
+    collection-title: "International Conference on Mobile Software Engineering and Systems (MOBILESoft)"
+    doi: "10.1109/MOBILESoft52590.2021.00010"
+    url: "https://doi.org/10.1109/MOBILESoft52590.2021.00010"
   - type: article
     title: "On the Documentation of Refactoring Types"
     authors:
@@ -149,6 +215,42 @@ references:
     journal: "Automated Software Engineering"
     doi: "10.1007/s10515-021-00314-w"
     url: "https://link.springer.com/article/10.1007/s10515-021-00314-w"
+  - type: article
+    title: "How Do I Refactor This? An Empirical Study on Refactoring Trends and Topics in Stack Overflow"
+    authors:
+      - family-names: "Peruma"
+        given-names: "Anthony"
+      - family-names: "Simmons"
+        given-names: "Steven"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Newman"
+        given-names: "Christian D."
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+      - family-names: "Ouni"
+        given-names: "Ali"
+    year: 2022
+    journal: "Empirical Software Engineering"
+    doi: "10.1007/s10664-021-10045-x"
+    url: "https://doi.org/10.1007/s10664-021-10045-x"
+  - type: article
+    title: "On the Use of Textual Feature Extraction Techniques to Support the Automated Detection of Refactoring Documentation"
+    authors:
+      - family-names: "Marmolejos"
+        given-names: "Licelot"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+      - family-names: "Newman"
+        given-names: "Christian D."
+      - family-names: "Ouni"
+        given-names: "Ali"
+    year: 2022
+    journal: "Innovations in Systems and Software Engineering"
+    doi: "10.1007/s11334-021-00388-5"
+    url: "https://doi.org/10.1007/s11334-021-00388-5"
   - type: article
     title: "Refactoring for Reuse: An Empirical Study"
     authors:
@@ -184,6 +286,23 @@ references:
     doi: "10.1145/3524842.3527932"
     url: "https://dl.acm.org/doi/pdf/10.1145/3524842.3527932"
   - type: conference-paper
+    title: "Refactoring Debt: Myth or Reality? An Exploratory Study on the Relationship Between Technical Debt and Refactoring"
+    authors:
+      - family-names: "Peruma"
+        given-names: "Anthony"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Newman"
+        given-names: "Christian D."
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+      - family-names: "Ouni"
+        given-names: "Ali"
+    year: 2022
+    collection-title: "International Conference on Mining Software Repositories (MSR), Mining Challenge"
+    doi: "10.1145/3524842.3528527"
+    url: "https://doi.org/10.1145/3524842.3528527"
+  - type: conference-paper
     title: "An Exploratory Study on Refactoring Documentation in Issues Handling"
     authors:
       - family-names: "AlOmar"
@@ -212,6 +331,42 @@ references:
     year: 2023
     collection-title: "International Conference on Software Engineering (ICSE)"
     url: "https://ieeexplore.ieee.org/document/10172545"
+  - type: article
+    title: "On the Impact of Single and Co-occurrent Refactorings on Quality Attributes in Android Applications"
+    authors:
+      - family-names: "Ouni"
+        given-names: "Ali"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Hamdi"
+        given-names: "Oumayma"
+      - family-names: "Ó Cinnéide"
+        given-names: "Mel"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+      - family-names: "Saied"
+        given-names: "Mohamed Aymen"
+    year: 2023
+    journal: "Journal of Systems and Software"
+    doi: "10.1016/j.jss.2023.111817"
+    url: "https://doi.org/10.1016/j.jss.2023.111817"
+  - type: article
+    title: "Exploring ChatGPT's Code Refactoring Capabilities: An Empirical Study"
+    authors:
+      - family-names: "DePalma"
+        given-names: "Kayla"
+      - family-names: "Miminoshvili"
+        given-names: "Izabel"
+      - family-names: "Henselder"
+        given-names: "Chiara"
+      - family-names: "Moss"
+        given-names: "Kate"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+    year: 2024
+    journal: "Expert Systems with Applications"
+    doi: "10.1016/j.eswa.2024.123602"
+    url: "https://doi.org/10.1016/j.eswa.2024.123602"
   - type: article
     title: "Behind the Scenes: On the Relationship Between Developer Experience and Refactoring"
     authors:
@@ -246,6 +401,19 @@ references:
     collection-title: "Mining Software Repositories (MSR)"
     doi: "10.1145/3643991.3645081"
     url: "https://dl.acm.org/doi/abs/10.1145/3643991.3645081"
+  - type: article
+    title: "Behind the Intent of Extract Method Refactoring: A Systematic Literature Review"
+    authors:
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+      - family-names: "Ouni"
+        given-names: "Ali"
+    year: 2024
+    journal: "IEEE Transactions on Software Engineering"
+    doi: "10.1109/TSE.2023.3345800"
+    url: "https://doi.org/10.1109/TSE.2023.3345800"
   - type: conference-paper
     title: "ChatGPT for Code Refactoring: Analyzing Topics, Interaction, and Effective Prompts"
     authors:
@@ -267,6 +435,48 @@ references:
     collection-title: "International Conference on Collaborative Advances in Software and Computing (CASCON)"
     doi: "10.1109/CASCON66301.2025.00068"
     url: "https://doi.org/10.1109/CASCON66301.2025.00068"
+  - type: conference-paper
+    title: "Evaluating the Effectiveness of ChatGPT in Improving Code Quality"
+    authors:
+      - family-names: "Divyansh"
+        given-names: "Shanal"
+      - family-names: "Apoorva"
+        given-names: "Pranjal"
+      - family-names: "Singh"
+        given-names: "Suraj Sanjay"
+      - family-names: "Ershadi"
+        given-names: "Anita"
+      - family-names: "Makwana"
+        given-names: "Hiral"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+    year: 2025
+    collection-title: "International Conference on Computing and Machine Intelligence (ICMI)"
+    doi: "10.1109/ICMI65310.2025.11139842"
+    url: "https://doi.org/10.1109/ICMI65310.2025.11139842"
+  - type: conference-paper
+    title: "On the Classification of Refactoring Code Reviews"
+    authors:
+      - family-names: "Sieber"
+        given-names: "Josef"
+      - family-names: "Schwirtlich"
+        given-names: "Tim"
+      - family-names: "Richard"
+        given-names: "John Melwin"
+      - family-names: "Raj"
+        given-names: "John Paul"
+      - family-names: "Premanand"
+        given-names: "Yeshwant Santhanakrishnan"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "ElSaid"
+        given-names: "AbdElRahman Ahmed"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+    year: 2025
+    collection-title: "International Conference on Computing and Machine Intelligence (ICMI)"
+    doi: "10.1109/ICMI65310.2025.11141041"
+    url: "https://doi.org/10.1109/ICMI65310.2025.11141041"
   - type: article
     title: "An Empirical Study on the Impact of Code Duplication-aware Refactoring Practices on Quality Metrics"
     authors:
@@ -283,3 +493,50 @@ references:
     year: 2025
     journal: "Information and Software Technology"
     url: "https://www.sciencedirect.com/science/article/abs/pii/S0950584924002015"
+  - type: conference-paper
+    title: "A Preliminary Study on How AI Coding Agents Describe Refactoring Activities"
+    authors:
+      - family-names: "Masmoudi"
+        given-names: "Aymen"
+      - family-names: "Khefacha"
+        given-names: "Belhassen"
+      - family-names: "Haralambous"
+        given-names: "Andrew"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+    year: 2026
+    collection-title: "Annual Computers, Software, and Applications Conference (COMPSAC)"
+    doi: "10.1109/COMPSAC69091.2026.00078"
+    url: "https://doi.org/10.1109/COMPSAC69091.2026.00078"
+  - type: article
+    title: "Empirical Insights into Chat Generative Pre-trained Transformer-Assisted Code Refactoring and Developer Dynamics"
+    authors:
+      - family-names: "Grant"
+        given-names: "James"
+      - family-names: "Mo"
+        given-names: "Jocelyn"
+      - family-names: "Jiang"
+        given-names: "Bowen"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+    year: 2026
+    journal: "Engineering Applications of Artificial Intelligence"
+    doi: "10.1016/j.engappai.2026.114865"
+    url: "https://doi.org/10.1016/j.engappai.2026.114865"
+  - type: article
+    title: "Software Refactoring Research with Large Language Models: A Systematic Literature Review"
+    authors:
+      - family-names: "Martinez"
+        given-names: "Sofia"
+      - family-names: "Xu"
+        given-names: "Luo"
+      - family-names: "Elnaggar"
+        given-names: "Mariam"
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+    year: 2026
+    journal: "Journal of Systems and Software"
+    doi: "10.1016/j.jss.2025.112762"
+    url: "https://doi.org/10.1016/j.jss.2025.112762"

@@ -1,7 +1,12 @@
 {%- assign b = include.paper -%}
-{%- assign key = b.slug | default: b.title | slugify | truncate: 24, '' -%}
+{%- assign surname = b.authors.first | split: ' ' | last | downcase | replace: 'ó', 'o' -%}
+{%- assign stop = 'a,an,the,on,of,in,how,do,i,can,toward,towards,behind,finding,mining,beyond,to,for,with,and,using,this,that,what,why,is,are' | split: ',' -%}
+{%- assign tw = '' -%}
+{%- assign words = b.title | slugify | split: '-' -%}
+{%- for w in words -%}{%- unless stop contains w or tw != '' -%}{%- assign tw = w -%}{%- endunless -%}{%- endfor -%}
+{%- assign key = surname | append: b.year | append: tw -%}
 {%- assign lb = '{' -%}{%- assign rb = '}' -%}
-{%- capture bibtex -%}@{{ b.bibtype }}{{ lb }}{{ key }}{{ b.year }},
+{%- capture bibtex -%}@{{ b.bibtype }}{{ lb }}{{ key }},
   title     = {{ lb }}{{ lb }}{{ b.title }}{{ rb }}{{ rb }},
   author    = {{ lb }}{{ b.authors | join: ' and ' }}{{ rb }},
   {% if b.bibtype == 'article' %}journal   = {{ lb }}{{ b.venue }}{{ rb }},{% else %}booktitle = {{ lb }}{{ b.venue }}{{ rb }},{% endif %}
