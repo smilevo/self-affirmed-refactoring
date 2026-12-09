@@ -105,6 +105,7 @@ h3 { font-size: 1.15rem; margin: 0 0 .4em; }
 .news-card { padding: 0; overflow: hidden; margin: 0; }
 .news-card img { display: block; width: 100%; height: 220px; object-fit: cover; }
 .news-card figcaption { padding: .9rem 1.1rem 1.1rem; font-size: .97rem; }
+.news-card:not(:has(img)) figcaption { padding-top: 1.1rem; }
 
 /* paper page */
 .paper { padding: 1.5rem 0 3rem; max-width: 860px; }
