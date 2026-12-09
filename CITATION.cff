@@ -14,18 +14,6 @@ authors:
     email: "mwmvse@rit.edu"
 references:
   - type: conference-paper
-    title: "Can Refactoring be Self-Affirmed? An Exploratory Study on How Developers Document their Refactoring Activities in Commit Messages"
-    authors:
-      - family-names: "AlOmar"
-        given-names: "Eman Abdullah"
-      - family-names: "Mkaouer"
-        given-names: "Mohamed Wiem"
-      - family-names: "Ouni"
-        given-names: "Ali"
-    year: 2019
-    collection-title: "3rd International Workshop on Refactoring (IWoR)"
-    url: "https://ieeexplore.ieee.org/document/8844429"
-  - type: conference-paper
     title: "On the Impact of Refactoring on the Relationship between Quality Attributes and Design Metrics"
     authors:
       - family-names: "AlOmar"
@@ -39,8 +27,8 @@ references:
     year: 2019
     collection-title: "International Symposium on Empirical Software Engineering and Measurement (ESEM)"
     url: "https://ieeexplore.ieee.org/document/8870177"
-  - type: article
-    title: "Toward the Automatic Classification of Self-Affirmed Refactoring"
+  - type: conference-paper
+    title: "Can Refactoring be Self-Affirmed? An Exploratory Study on How Developers Document their Refactoring Activities in Commit Messages"
     authors:
       - family-names: "AlOmar"
         given-names: "Eman Abdullah"
@@ -48,11 +36,9 @@ references:
         given-names: "Mohamed Wiem"
       - family-names: "Ouni"
         given-names: "Ali"
-    year: 2021
-    journal: "Journal of Systems and Software"
-    volume: 171
-    notes: "Article 110821; published online in 2020."
-    url: "https://www.sciencedirect.com/science/article/pii/S016412122030217X"
+    year: 2019
+    collection-title: "3rd International Workshop on Refactoring (IWoR)"
+    url: "https://ieeexplore.ieee.org/document/8844429"
   - type: conference-paper
     title: "How Do Developers Refactor Code to Improve Code Reusability?"
     authors:
@@ -92,25 +78,9 @@ references:
         given-names: "Ali"
       - family-names: "Kessentini"
         given-names: "Marouane"
-    year: 2020
+    year: 2021
     journal: "Expert Systems with Applications"
     url: "https://www.sciencedirect.com/science/article/pii/S095741742030912X"
-  - type: book-section
-    title: "Mining and Managing Big Data Refactoring for Design Improvement: Are We There Yet?"
-    authors:
-      - family-names: "AlOmar"
-        given-names: "Eman Abdullah"
-      - family-names: "Mkaouer"
-        given-names: "Mohamed Wiem"
-      - family-names: "Ouni"
-        given-names: "Ali"
-    year: 2021
-    collection-title: "Knowledge Management in the Development of Data-Intensive Systems"
-    publisher:
-      name: "Auerbach Publications (CRC Press)"
-    start: 127
-    end: 140
-    doi: "10.1201/9781003001188-9"
   - type: conference-paper
     title: "Refactoring Practices in the Context of Modern Code Review: An Industrial Case Study at Xerox"
     authors:
@@ -128,39 +98,36 @@ references:
     collection-title: "International Conference on Software Engineering (ICSE)"
     url: "https://ieeexplore.ieee.org/document/9401999"
   - type: article
-    title: "Behind the Scenes: On the Relationship Between Developer Experience and Refactoring"
+    title: "Toward the Automatic Classification of Self-Affirmed Refactoring"
     authors:
       - family-names: "AlOmar"
         given-names: "Eman Abdullah"
-      - family-names: "Peruma"
-        given-names: "Anthony"
       - family-names: "Mkaouer"
         given-names: "Mohamed Wiem"
-      - family-names: "Newman"
-        given-names: "Christian D."
       - family-names: "Ouni"
         given-names: "Ali"
     year: 2021
-    journal: "Journal of Software: Evolution and Process"
-    doi: "10.1002/smr.2395"
-  - type: article
-    title: "Refactoring for Reuse: An Empirical Study"
+    journal: "Journal of Systems and Software"
+    volume: 171
+    notes: "Article 110821; published online in 2020."
+    url: "https://www.sciencedirect.com/science/article/pii/S016412122030217X"
+  - type: book-section
+    title: "Mining and Managing Big Data Refactoring for Design Improvement: Are We There Yet?"
     authors:
       - family-names: "AlOmar"
         given-names: "Eman Abdullah"
-      - family-names: "Wang"
-        given-names: "Tianjia"
-      - family-names: "Raut"
-        given-names: "Vaibhavi"
       - family-names: "Mkaouer"
         given-names: "Mohamed Wiem"
-      - family-names: "Newman"
-        given-names: "Christian D."
       - family-names: "Ouni"
         given-names: "Ali"
     year: 2021
-    journal: "Innovations in Systems and Software Engineering"
-    doi: "10.1007/s11334-021-00422-6"
+    collection-title: "Knowledge Management in the Development of Data-Intensive Systems"
+    publisher:
+      name: "Auerbach Publications (CRC Press)"
+    start: 127
+    end: 140
+    doi: "10.1201/9781003001188-9"
+    url: "https://www.taylorfrancis.com/chapters/edit/10.1201/9781003001188-9/mining-managing-big-data-refactoring-design-improvement-yet-eman-abdullah-alomar-mohamed-wiem-mkaouer-ali-ouni"
   - type: article
     title: "On the Documentation of Refactoring Types"
     authors:
@@ -178,9 +145,29 @@ references:
         given-names: "Ali"
       - family-names: "Yu"
         given-names: "Zhe"
-    year: 2021
+    year: 2022
     journal: "Automated Software Engineering"
     doi: "10.1007/s10515-021-00314-w"
+    url: "https://link.springer.com/article/10.1007/s10515-021-00314-w"
+  - type: article
+    title: "Refactoring for Reuse: An Empirical Study"
+    authors:
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Wang"
+        given-names: "Tianjia"
+      - family-names: "Raut"
+        given-names: "Vaibhavi"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+      - family-names: "Newman"
+        given-names: "Christian D."
+      - family-names: "Ouni"
+        given-names: "Ali"
+    year: 2022
+    journal: "Innovations in Systems and Software Engineering"
+    doi: "10.1007/s11334-021-00422-6"
+    url: "https://link.springer.com/article/10.1007/s11334-021-00422-6"
   - type: conference-paper
     title: "Code Review Practices for Refactoring Changes: An Empirical Study on OpenStack"
     authors:
@@ -195,6 +182,7 @@ references:
     year: 2022
     collection-title: "Mining Software Repositories (MSR), Technical Track"
     doi: "10.1145/3524842.3527932"
+    url: "https://dl.acm.org/doi/pdf/10.1145/3524842.3527932"
   - type: conference-paper
     title: "An Exploratory Study on Refactoring Documentation in Issues Handling"
     authors:
@@ -211,6 +199,7 @@ references:
     year: 2022
     collection-title: "Mining Software Repositories (MSR), Mining Challenge"
     doi: "10.1145/3524842.3528525"
+    url: "https://dl.acm.org/doi/pdf/10.1145/3524842.3528525"
   - type: conference-paper
     title: "On the Use of Static Analysis to Engage Students with Software Quality Improvement: An Experience with PMD"
     authors:
@@ -223,6 +212,23 @@ references:
     year: 2023
     collection-title: "International Conference on Software Engineering (ICSE)"
     url: "https://ieeexplore.ieee.org/document/10172545"
+  - type: article
+    title: "Behind the Scenes: On the Relationship Between Developer Experience and Refactoring"
+    authors:
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+      - family-names: "Peruma"
+        given-names: "Anthony"
+      - family-names: "Mkaouer"
+        given-names: "Mohamed Wiem"
+      - family-names: "Newman"
+        given-names: "Christian D."
+      - family-names: "Ouni"
+        given-names: "Ali"
+    year: 2024
+    journal: "Journal of Software: Evolution and Process"
+    doi: "10.1002/smr.2395"
+    url: "https://onlinelibrary.wiley.com/doi/abs/10.1002/smr.2395"
   - type: conference-paper
     title: "How to Refactor this Code? An Exploratory Study on Developer-ChatGPT Refactoring Conversations"
     authors:
@@ -239,22 +245,7 @@ references:
     year: 2024
     collection-title: "Mining Software Repositories (MSR)"
     doi: "10.1145/3643991.3645081"
-  - type: article
-    title: "Deciphering Refactoring Branch Dynamics in Modern Code Review: An Empirical Study on Qt"
-    authors:
-      - family-names: "AlOmar"
-        given-names: "Eman Abdullah"
-    year: 2024
-    journal: "Information and Software Technology"
-    url: "https://www.sciencedirect.com/science/article/abs/pii/S0950584924002015"
-  - type: article
-    title: "An Empirical Study on the Impact of Code Duplication-aware Refactoring Practices on Quality Metrics"
-    authors:
-      - family-names: "AlOmar"
-        given-names: "Eman Abdullah"
-    year: 2025
-    journal: "Information and Software Technology"
-    url: "https://www.sciencedirect.com/science/article/pii/S0950584925000266"
+    url: "https://dl.acm.org/doi/abs/10.1145/3643991.3645081"
   - type: conference-paper
     title: "ChatGPT for Code Refactoring: Analyzing Topics, Interaction, and Effective Prompts"
     authors:
@@ -275,3 +266,20 @@ references:
     year: 2025
     collection-title: "International Conference on Collaborative Advances in Software and Computing (CASCON)"
     doi: "10.1109/CASCON66301.2025.00068"
+    url: "https://doi.org/10.1109/CASCON66301.2025.00068"
+  - type: article
+    title: "An Empirical Study on the Impact of Code Duplication-aware Refactoring Practices on Quality Metrics"
+    authors:
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+    year: 2025
+    journal: "Information and Software Technology"
+    url: "https://www.sciencedirect.com/science/article/pii/S0950584925000266"
+  - type: article
+    title: "Deciphering Refactoring Branch Dynamics in Modern Code Review: An Empirical Study on Qt"
+    authors:
+      - family-names: "AlOmar"
+        given-names: "Eman Abdullah"
+    year: 2025
+    journal: "Information and Software Technology"
+    url: "https://www.sciencedirect.com/science/article/abs/pii/S0950584924002015"
