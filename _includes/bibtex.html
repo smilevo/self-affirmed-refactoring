@@ -1,6 +1,6 @@
 {%- assign b = include.paper -%}
 {%- assign surname = b.authors.first | split: ' ' | last | downcase | replace: 'ó', 'o' -%}
-{%- assign stop = 'a,an,the,on,of,in,how,do,i,can,toward,towards,behind,finding,mining,beyond,to,for,with,and,using,this,that,what,why,is,are' | split: ',' -%}
+{%- assign stop = 'a,an,the,on,of,in,how,do,i,can,toward,towards,behind,finding,mining,beyond,to,for,with,and,using,this,that,what,why,is,are,empirical,study,exploratory,preliminary' | split: ',' -%}
 {%- assign tw = '' -%}
 {%- assign words = b.title | slugify | split: '-' -%}
 {%- for w in words -%}{%- unless stop contains w or tw != '' -%}{%- assign tw = w -%}{%- endunless -%}{%- endfor -%}
