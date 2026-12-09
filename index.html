@@ -72,8 +72,8 @@ description: Papers, datasets, and replication packages on how developers docume
   <div class="grid grid-3">
     {% for n in site.data.news %}
     <figure class="card news-card">
-      <img src="{{ n.image | relative_url }}" alt="{{ n.alt }}" loading="lazy" width="400" height="300">
-      <figcaption><strong>{{ n.title }}</strong><br>{{ n.text }}</figcaption>
+      {% if n.image %}<img src="{{ n.image | relative_url }}" alt="{{ n.alt }}" loading="lazy" width="400" height="300">{% endif %}
+      <figcaption><strong>{{ n.title }}</strong>{% if n.date %} <span class="muted">({{ n.date }})</span>{% endif %}<br>{{ n.text }}</figcaption>
     </figure>
     {% endfor %}
   </div>
