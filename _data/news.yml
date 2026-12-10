@@ -1,8 +1,8 @@
 - title: CASCON 2025 presentation
   date: November 2025
   image: /Images/cascon25.jpg
-  alt: "A presenter speaking at the front of a lecture hall with a slide projected on the screen behind"
-  text: "Our paper on how developers ask ChatGPT for refactoring was presented at CASCON 2025. We text-mined 715 refactoring-related interactions from nearly 30,000 ChatGPT prompts and responses to study developers' explicit refactoring intentions."
+  alt: "Eman Abdullah AlOmar presenting at CASCON 2025, standing at the front of a lecture hall with a slide on the screen behind her"
+  text: "Eman presented our paper on how developers ask ChatGPT for refactoring at CASCON 2025. We text-mined 715 refactoring-related interactions from nearly 30,000 ChatGPT prompts and responses to study developers' explicit refactoring intentions."
 - title: MSR 2025 wrap-up
   date: May 2025
   image: /Images/msr25.jpg
